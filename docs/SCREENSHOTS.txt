@@ -1,0 +1,4 @@
+Put dashboard.png and api.png here.
+
+Dashboard: run `streamlit run app/dashboard.py` and screenshot it.
+API: open http://127.0.0.1:8000/docs and screenshot it.

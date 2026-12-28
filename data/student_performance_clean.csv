@@ -1,0 +1,1201 @@
+student_id,school_name,grade_level,attendance_rate,quiz_average,exam_average,assignment_completion,study_hours_per_week,behaviour_incidents,internet_access,device_access,risk_level,final_status,overall_average
+STU10000,Batangas City East Integrated School,12,84.82,79.82,60.78,74.66,9.65,0,Yes,Shared,Moderate,On Track,70.3
+STU10001,Balagtas Learning Center,9,84.28,89.61,52.15,64.39,3.26,2,Yes,Personal,Moderate,On Track,70.88
+STU10002,Kumintang Ibaba Integrated School,12,94.0,87.65,72.57,57.07,11.81,2,Yes,Personal,Low,On Track,80.11
+STU10003,Pallocan West National High School,11,89.87,94.63,57.1,75.82,3.97,2,Yes,Personal,Moderate,On Track,75.86
+STU10004,Pallocan West National High School,10,65.93,90.29,96.46,91.66,2.16,7,Yes,Personal,Moderate,On Track,93.38
+STU10005,Batangas City Science Academy,12,66.73,62.36,45.22,87.84,10.47,0,Yes,Shared,Moderate,On Track,53.79
+STU10006,Batangas City East Integrated School,10,86.05,77.79,52.88,73.39,13.45,4,Yes,Personal,Moderate,On Track,65.34
+STU10007,Kumintang Ibaba Integrated School,11,82.02,64.87,58.56,81.76,17.23,7,Yes,Personal,Moderate,On Track,61.72
+STU10008,Batangas City South National High School,8,74.11,66.49,55.94,74.63,15.87,7,No,Shared,High,At Risk,61.22
+STU10009,Batangas City East Integrated School,12,79.65,96.6,57.42,81.06,17.29,4,Yes,Personal,Moderate,On Track,77.01
+STU10010,Pallocan West National High School,10,91.53,84.09,81.08,78.29,15.44,7,Yes,Personal,Low,On Track,82.58
+STU10011,Batangas City Science Academy,11,93.93,98.73,63.01,85.64,14.36,3,Yes,Shared,Low,On Track,80.87
+STU10012,Balagtas Learning Center,9,84.64,70.85,78.83,77.85,1.19,4,Yes,Shared,Moderate,On Track,74.84
+STU10013,Balagtas Learning Center,12,78.49,76.87,93.96,97.33,12.9,4,Yes,Personal,Moderate,On Track,85.42
+STU10014,Balagtas Learning Center,7,74.47,74.36,78.14,74.26,3.29,0,Yes,Unknown,High,At Risk,76.25
+STU10015,Balagtas Learning Center,7,83.27,55.36,83.2,55.72,2.11,0,Yes,Shared,Moderate,On Track,69.28
+STU10016,Pallocan West National High School,10,76.02,61.84,65.1,65.64,3.97,7,Yes,Shared,High,At Risk,63.47
+STU10017,Batangas City East Integrated School,11,84.74,76.38,53.79,77.53,16.64,1,Yes,Personal,Low,On Track,65.08
+STU10018,Balagtas Learning Center,11,88.68,53.37,62.63,79.33,15.13,2,No,Shared,Moderate,On Track,58.0
+STU10019,Pallocan West National High School,9,67.31,96.57,98.04,79.86,19.03,4,Yes,Shared,Moderate,On Track,97.3
+STU10020,Pallocan West National High School,10,65.04,56.19,79.2,87.15,19.6,4,Yes,Personal,Moderate,On Track,67.69
+STU10021,Alangilan Senior High School,10,72.43,59.9,60.26,67.36,17.97,4,Yes,Unknown,High,At Risk,60.08
+STU10022,Batangas City South National High School,12,96.31,88.27,69.8,84.92,3.53,7,Yes,Unknown,Moderate,On Track,79.04
+STU10023,Batangas City Science Academy,10,87.62,54.85,90.95,86.68,17.69,6,Yes,Personal,Moderate,On Track,72.9
+STU10024,Balagtas Learning Center,9,71.02,95.01,81.76,73.51,16.93,7,No,Shared,High,At Risk,88.38
+STU10025,Kumintang Ibaba Integrated School,12,96.16,86.29,75.84,73.1,17.55,5,Yes,Personal,Moderate,On Track,81.06
+STU10026,Alangilan Senior High School,7,81.45,53.43,93.68,63.05,3.88,7,Yes,Shared,High,At Risk,73.56
+STU10027,Balagtas Learning Center,12,81.66,84.59,81.98,73.63,3.22,4,Yes,Shared,Moderate,On Track,83.28
+STU10028,Pallocan West National High School,7,97.74,81.58,80.35,90.41,18.55,4,Yes,Personal,Low,On Track,80.96
+STU10029,Pallocan West National High School,8,67.08,87.87,55.44,95.9,4.3,6,Yes,Personal,High,At Risk,71.66
+STU10030,Pallocan West National High School,11,72.53,91.41,50.85,81.71,8.0,6,No,Personal,High,At Risk,71.13
+STU10031,Batangas City South National High School,11,85.5,85.92,98.08,68.47,9.66,0,Yes,Unknown,Moderate,On Track,92.0
+STU10032,Batangas City East Integrated School,12,71.84,79.31,77.94,85.7,3.36,7,Yes,Personal,Moderate,On Track,78.62
+STU10033,Pallocan West National High School,11,88.78,66.12,67.86,88.31,1.39,5,Yes,Shared,High,At Risk,66.99
+STU10034,Batangas City Science Academy,10,72.49,84.86,77.4,69.95,19.89,7,Yes,Personal,Moderate,On Track,81.13
+STU10035,Batangas City East Integrated School,9,68.47,97.85,48.4,92.19,17.66,5,Yes,Personal,Moderate,On Track,73.12
+STU10036,Batangas City Science Academy,7,72.24,79.38,90.22,58.32,18.33,7,Yes,Unknown,High,At Risk,84.8
+STU10037,Balagtas Learning Center,7,79.8,83.22,56.92,55.48,6.41,2,Yes,Personal,Moderate,On Track,70.07
+STU10038,Batangas City South National High School,8,71.16,71.86,89.25,60.53,5.18,1,Yes,Personal,Moderate,On Track,80.56
+STU10039,Kumintang Ibaba Integrated School,7,69.71,87.81,74.39,62.02,9.09,1,Yes,Personal,Moderate,On Track,81.1
+STU10040,Batangas City South National High School,10,95.11,99.88,60.21,94.55,9.61,2,No,Personal,Moderate,On Track,80.04
+STU10041,Balagtas Learning Center,11,76.21,58.02,46.66,74.12,1.11,1,Yes,Personal,High,At Risk,52.34
+STU10042,Kumintang Ibaba Integrated School,12,77.63,60.12,89.87,67.37,15.81,3,Yes,Personal,Moderate,On Track,75.0
+STU10043,Alangilan Senior High School,9,66.93,76.97,54.71,74.31,19.94,1,Yes,Personal,Moderate,On Track,65.84
+STU10044,Batangas City East Integrated School,12,77.51,74.07,47.85,72.77,11.05,1,Yes,Personal,Moderate,On Track,60.96
+STU10045,Batangas City Science Academy,12,74.27,78.58,86.57,68.57,8.38,4,Yes,Personal,Moderate,On Track,82.57
+STU10046,Pallocan West National High School,12,86.37,52.45,64.25,61.21,8.46,6,Yes,Personal,High,At Risk,58.35
+STU10047,Batangas City Science Academy,9,72.19,70.21,66.41,84.52,2.83,1,Yes,Personal,Moderate,On Track,68.31
+STU10048,Kumintang Ibaba Integrated School,8,96.09,79.15,58.59,61.15,6.06,4,Yes,Unknown,High,At Risk,68.87
+STU10049,Balagtas Learning Center,12,97.54,79.26,92.25,89.89,10.54,5,Yes,Personal,Low,On Track,85.76
+STU10050,Balagtas Learning Center,8,68.49,82.87,61.35,64.08,9.21,5,Yes,Personal,High,At Risk,72.11
+STU10051,Batangas City South National High School,9,68.76,86.01,56.56,87.91,11.36,0,No,Personal,Moderate,On Track,71.28
+STU10052,Alangilan Senior High School,7,69.04,82.08,62.01,91.25,17.13,5,Yes,Unknown,High,At Risk,72.04
+STU10053,Pallocan West National High School,11,86.68,89.51,56.17,60.64,5.28,0,Yes,Shared,Moderate,On Track,72.84
+STU10054,Pallocan West National High School,10,69.27,81.24,62.47,58.9,1.53,1,Yes,Shared,High,At Risk,71.85
+STU10055,Batangas City East Integrated School,7,94.83,76.88,49.56,97.73,1.73,2,Yes,Unknown,Moderate,On Track,63.22
+STU10056,Pallocan West National High School,8,91.4,80.31,53.72,75.84,3.55,6,Yes,Shared,Moderate,On Track,67.02
+STU10057,Batangas City South National High School,10,93.69,55.06,67.94,83.36,11.84,1,Yes,Unknown,Moderate,On Track,61.5
+STU10058,Balagtas Learning Center,10,83.41,63.66,93.37,56.05,16.36,6,No,Personal,High,At Risk,78.52
+STU10059,Kumintang Ibaba Integrated School,11,99.88,76.37,48.15,67.54,17.85,7,Yes,Shared,Moderate,On Track,62.26
+STU10060,Batangas City Science Academy,8,66.55,93.65,56.7,77.74,13.07,7,Yes,Shared,Moderate,On Track,75.18
+STU10061,Balagtas Learning Center,12,79.04,83.95,94.96,94.88,8.66,2,Yes,Unknown,Moderate,On Track,89.46
+STU10062,Alangilan Senior High School,9,76.34,54.52,93.95,67.21,3.94,0,Yes,Personal,High,At Risk,74.24
+STU10063,Batangas City Science Academy,11,98.2,79.61,82.37,89.88,8.63,1,Yes,Shared,Low,On Track,80.99
+STU10064,Alangilan Senior High School,8,85.19,61.09,58.23,84.8,7.32,6,Yes,Personal,Moderate,On Track,59.66
+STU10065,Alangilan Senior High School,7,93.22,86.7,68.09,60.19,17.53,1,Yes,Personal,Low,On Track,77.4
+STU10066,Batangas City Science Academy,7,70.96,91.37,56.62,68.2,10.25,5,Yes,Personal,High,At Risk,74.0
+STU10067,Alangilan Senior High School,9,99.25,79.67,52.07,65.7,5.3,2,Yes,Personal,Moderate,On Track,65.87
+STU10068,Batangas City East Integrated School,12,82.45,79.57,65.9,74.91,6.49,6,Yes,Shared,Moderate,On Track,72.74
+STU10069,Pallocan West National High School,7,82.28,66.93,76.67,83.59,3.59,4,Yes,Personal,Moderate,On Track,71.8
+STU10070,Balagtas Learning Center,9,98.98,72.31,64.8,74.5,18.45,4,Yes,Personal,Moderate,On Track,68.56
+STU10071,Batangas City South National High School,7,78.33,93.21,78.6,66.0,1.96,6,Yes,Personal,High,At Risk,85.9
+STU10072,Pallocan West National High School,12,78.91,86.17,61.29,86.31,1.24,7,Yes,Shared,High,At Risk,73.73
+STU10073,Batangas City East Integrated School,11,85.47,75.99,64.02,81.3,4.48,2,Yes,Shared,Moderate,On Track,70.0
+STU10074,Kumintang Ibaba Integrated School,11,69.48,68.41,88.49,78.37,16.41,4,Yes,Shared,Moderate,On Track,78.45
+STU10075,Pallocan West National High School,11,76.24,52.52,93.31,79.95,10.95,5,Yes,Personal,Moderate,On Track,72.92
+STU10076,Alangilan Senior High School,10,71.76,57.15,62.71,64.99,12.89,6,Yes,Shared,High,At Risk,59.93
+STU10077,Batangas City South National High School,11,68.61,59.65,76.43,85.62,7.8,3,Yes,Shared,Moderate,On Track,68.04
+STU10078,Pallocan West National High School,7,95.32,68.67,60.3,72.44,2.3,2,No,Personal,High,At Risk,64.48
+STU10079,Kumintang Ibaba Integrated School,12,85.63,97.21,47.93,71.36,17.27,6,No,Personal,High,At Risk,72.57
+STU10080,Batangas City Science Academy,11,77.55,75.26,85.58,61.74,4.65,7,Yes,Personal,High,At Risk,80.42
+STU10081,Pallocan West National High School,11,79.3,61.74,54.41,81.86,1.63,4,Yes,Personal,High,At Risk,58.08
+STU10082,Batangas City South National High School,9,80.1,55.29,68.41,82.12,11.88,0,Yes,Personal,Low,On Track,61.85
+STU10083,Balagtas Learning Center,11,87.16,66.92,71.79,70.31,2.58,2,Yes,Personal,Moderate,On Track,69.36
+STU10084,Kumintang Ibaba Integrated School,9,97.44,90.79,55.15,93.69,2.82,3,Yes,Personal,Moderate,On Track,72.97
+STU10085,Kumintang Ibaba Integrated School,7,97.65,69.17,50.2,93.05,16.21,5,Yes,Personal,Moderate,On Track,59.68
+STU10086,Batangas City East Integrated School,12,78.7,88.63,64.14,59.91,10.34,5,Yes,Personal,High,At Risk,76.38
+STU10087,Alangilan Senior High School,8,76.52,90.14,97.38,86.28,5.59,6,Yes,Shared,Moderate,On Track,93.76
+STU10088,Balagtas Learning Center,7,80.79,55.54,78.83,72.72,7.62,0,Yes,Personal,Moderate,On Track,67.18
+STU10089,Balagtas Learning Center,10,84.88,80.43,65.98,99.99,14.86,3,Yes,Personal,Low,On Track,73.21
+STU10090,Pallocan West National High School,8,81.16,97.95,47.14,65.13,2.26,5,Yes,Shared,High,At Risk,72.54
+STU10091,Balagtas Learning Center,12,88.06,70.11,78.02,67.62,3.21,7,No,Personal,High,At Risk,74.06
+STU10092,Balagtas Learning Center,9,84.4,52.55,50.07,74.89,12.71,1,Yes,Personal,Moderate,On Track,51.31
+STU10093,Alangilan Senior High School,7,76.23,96.17,74.84,67.09,12.53,7,Yes,Personal,Moderate,On Track,85.5
+STU10094,Batangas City Science Academy,12,77.1,94.18,86.36,86.14,19.48,0,Yes,Personal,Low,On Track,90.27
+STU10095,Alangilan Senior High School,10,78.25,76.11,68.3,76.64,8.12,1,Yes,Personal,Low,On Track,72.2
+STU10096,Batangas City South National High School,8,68.31,77.61,61.47,64.94,2.24,6,Yes,Personal,High,At Risk,69.54
+STU10097,Kumintang Ibaba Integrated School,11,70.81,60.59,47.61,77.79,11.21,6,Yes,Personal,High,At Risk,54.1
+STU10098,Kumintang Ibaba Integrated School,10,90.31,90.97,46.36,95.0,13.13,7,No,Personal,Moderate,On Track,68.66
+STU10099,Batangas City East Integrated School,7,78.62,74.93,68.65,90.66,3.65,4,Yes,Unknown,High,At Risk,71.79
+STU10100,Balagtas Learning Center,11,72.51,51.69,93.58,77.45,11.5,4,Yes,Personal,Moderate,On Track,72.63
+STU10101,Batangas City South National High School,9,84.69,84.15,58.42,67.98,4.76,4,Yes,Personal,High,At Risk,71.28
+STU10102,Balagtas Learning Center,11,91.44,97.52,76.57,63.09,17.05,4,No,Personal,Moderate,On Track,87.04
+STU10103,Batangas City East Integrated School,12,74.01,91.46,82.64,94.53,16.87,4,Yes,Shared,Moderate,On Track,87.05
+STU10104,Balagtas Learning Center,10,93.94,63.86,48.35,86.96,9.16,2,No,Shared,Moderate,On Track,56.1
+STU10105,Balagtas Learning Center,11,97.46,52.67,53.42,80.75,19.37,6,Yes,Shared,Moderate,On Track,53.04
+STU10106,Balagtas Learning Center,8,85.91,97.02,63.22,94.57,19.62,2,Yes,Personal,Low,On Track,80.12
+STU10107,Kumintang Ibaba Integrated School,8,88.41,96.85,81.86,60.48,3.46,4,No,Personal,High,At Risk,89.35
+STU10108,Pallocan West National High School,9,66.84,76.62,69.15,85.71,7.99,5,Yes,Shared,Moderate,On Track,72.89
+STU10109,Kumintang Ibaba Integrated School,12,98.09,82.12,85.38,64.75,12.41,4,Yes,Personal,Moderate,On Track,83.75
+STU10110,Batangas City South National High School,10,78.74,73.13,92.72,60.43,2.61,4,No,Unknown,High,At Risk,82.92
+STU10111,Balagtas Learning Center,9,97.34,70.99,86.71,75.95,8.27,0,Yes,Personal,Low,On Track,78.85
+STU10112,Pallocan West National High School,11,85.26,55.97,99.57,72.43,5.96,2,Yes,Personal,Moderate,On Track,77.77
+STU10113,Pallocan West National High School,12,65.16,54.84,86.49,97.35,19.09,3,No,Personal,Moderate,On Track,70.66
+STU10114,Pallocan West National High School,12,66.35,61.64,91.87,69.58,8.82,3,No,Personal,High,At Risk,76.76
+STU10115,Pallocan West National High School,8,88.81,91.83,90.78,91.67,15.49,7,No,Shared,Moderate,On Track,91.3
+STU10116,Batangas City East Integrated School,11,84.69,57.29,85.16,88.7,8.35,7,No,Personal,Moderate,On Track,71.22
+STU10117,Batangas City East Integrated School,10,65.93,61.33,89.1,85.06,3.5,5,Yes,Personal,High,At Risk,75.22
+STU10118,Batangas City South National High School,9,91.02,77.43,96.41,96.42,17.4,2,No,Personal,Low,On Track,86.92
+STU10119,Batangas City East Integrated School,9,94.83,60.76,71.14,73.36,1.01,0,Yes,Shared,Moderate,On Track,65.95
+STU10120,Pallocan West National High School,7,82.37,58.16,80.11,72.54,2.06,6,Yes,Personal,High,At Risk,69.13
+STU10121,Kumintang Ibaba Integrated School,8,81.3,78.17,73.32,62.24,7.92,7,Yes,Unknown,Moderate,On Track,75.74
+STU10122,Kumintang Ibaba Integrated School,10,65.19,68.4,91.81,67.41,14.05,3,Yes,Shared,Moderate,On Track,80.1
+STU10123,Pallocan West National High School,12,92.53,81.31,68.72,94.59,7.49,6,Yes,Personal,Low,On Track,75.02
+STU10124,Balagtas Learning Center,12,76.58,95.61,90.08,76.35,2.26,7,No,Shared,High,At Risk,92.84
+STU10125,Pallocan West National High School,8,95.76,57.55,88.96,70.36,7.04,4,Yes,Unknown,High,At Risk,73.26
+STU10126,Batangas City East Integrated School,11,78.06,95.67,97.9,64.73,5.65,1,Yes,Personal,Moderate,On Track,96.78
+STU10127,Balagtas Learning Center,7,84.78,95.12,58.69,76.82,1.1,0,Yes,Personal,Moderate,On Track,76.9
+STU10128,Kumintang Ibaba Integrated School,11,74.46,91.45,84.03,87.25,11.16,6,Yes,Personal,Moderate,On Track,87.74
+STU10129,Kumintang Ibaba Integrated School,9,70.62,81.56,86.63,67.9,3.22,4,Yes,Shared,High,At Risk,84.1
+STU10130,Pallocan West National High School,9,92.12,81.01,96.5,89.1,6.46,1,Yes,Personal,Low,On Track,88.76
+STU10131,Pallocan West National High School,11,82.38,81.96,94.88,83.34,13.18,0,Yes,Shared,Low,On Track,88.42
+STU10132,Batangas City East Integrated School,9,83.78,84.52,76.54,90.44,14.78,7,Yes,Personal,Low,On Track,80.53
+STU10133,Pallocan West National High School,11,98.79,50.82,76.85,66.29,6.01,2,Yes,Personal,Moderate,On Track,63.83
+STU10134,Balagtas Learning Center,10,98.73,97.9,54.2,83.4,7.25,2,Yes,Personal,Low,On Track,76.05
+STU10135,Alangilan Senior High School,12,94.95,79.28,98.62,61.92,5.69,5,Yes,Shared,Moderate,On Track,88.95
+STU10136,Kumintang Ibaba Integrated School,10,71.57,89.07,59.03,71.37,19.18,2,Yes,Personal,Moderate,On Track,74.05
+STU10137,Batangas City East Integrated School,8,85.8,68.86,84.86,87.6,4.62,7,Yes,Personal,Moderate,On Track,76.86
+STU10138,Alangilan Senior High School,11,95.74,50.62,88.77,83.43,4.48,5,Yes,Personal,Moderate,On Track,69.69
+STU10139,Pallocan West National High School,9,78.11,75.49,69.27,63.45,9.46,2,Yes,Personal,Moderate,On Track,72.38
+STU10140,Batangas City Science Academy,10,68.54,75.36,56.62,93.63,4.6,2,Yes,Personal,Moderate,On Track,65.99
+STU10141,Batangas City South National High School,7,93.38,71.85,55.39,57.4,3.98,6,Yes,Unknown,High,At Risk,63.62
+STU10142,Batangas City South National High School,7,81.86,66.99,92.11,81.78,2.82,4,Yes,Personal,Moderate,On Track,79.55
+STU10143,Alangilan Senior High School,10,84.75,62.49,73.09,99.27,13.16,7,Yes,Shared,Moderate,On Track,67.79
+STU10144,Batangas City Science Academy,8,99.38,76.38,49.96,78.92,12.63,2,Yes,Personal,Low,On Track,63.17
+STU10145,Balagtas Learning Center,12,86.25,68.76,84.44,91.03,13.35,0,Yes,Shared,Low,On Track,76.6
+STU10146,Batangas City East Integrated School,12,79.87,98.5,58.76,81.78,15.69,7,No,Personal,High,At Risk,78.63
+STU10147,Batangas City South National High School,11,77.95,58.65,93.2,90.24,7.2,1,Yes,Personal,Moderate,On Track,75.92
+STU10148,Balagtas Learning Center,11,79.62,65.98,62.03,84.5,18.45,6,Yes,Personal,High,At Risk,64.0
+STU10149,Batangas City East Integrated School,10,69.14,64.7,56.01,86.1,14.93,5,No,Personal,High,At Risk,60.36
+STU10150,Balagtas Learning Center,7,92.82,77.17,49.67,65.25,16.29,1,Yes,Personal,Moderate,On Track,63.42
+STU10151,Batangas City South National High School,9,94.32,74.96,73.13,88.38,14.7,6,Yes,Personal,Low,On Track,74.04
+STU10152,Batangas City Science Academy,9,74.95,82.19,69.79,65.71,7.81,0,No,Personal,Moderate,On Track,75.99
+STU10153,Alangilan Senior High School,12,75.63,97.5,86.32,99.13,6.38,3,Yes,Unknown,Moderate,On Track,91.91
+STU10154,Pallocan West National High School,8,95.6,64.26,70.55,65.25,9.03,2,No,Personal,Moderate,On Track,67.4
+STU10155,Kumintang Ibaba Integrated School,9,65.84,84.64,63.91,65.65,2.84,5,Yes,Unknown,High,At Risk,74.28
+STU10156,Batangas City East Integrated School,9,83.22,51.25,59.39,93.64,9.57,4,Yes,Personal,Moderate,On Track,55.32
+STU10157,Pallocan West National High School,7,81.23,63.12,60.3,65.93,1.82,4,Yes,Personal,High,At Risk,61.71
+STU10158,Pallocan West National High School,7,89.15,73.19,96.03,71.24,1.07,3,Yes,Personal,Moderate,On Track,84.61
+STU10159,Balagtas Learning Center,9,70.72,51.55,54.08,87.16,18.7,5,No,Personal,High,At Risk,52.82
+STU10160,Batangas City Science Academy,7,88.39,80.88,99.35,62.14,14.1,1,Yes,Personal,Low,On Track,90.12
+STU10161,Kumintang Ibaba Integrated School,7,78.19,83.92,62.98,62.16,11.68,5,Yes,Shared,High,At Risk,73.45
+STU10162,Alangilan Senior High School,9,86.66,87.34,49.86,76.89,7.48,0,Yes,Shared,Low,On Track,68.6
+STU10163,Alangilan Senior High School,8,66.4,75.83,58.68,65.97,11.84,0,Yes,Personal,Moderate,On Track,67.26
+STU10164,Alangilan Senior High School,10,81.16,80.2,48.21,65.6,17.94,5,Yes,Personal,Moderate,On Track,64.2
+STU10165,Balagtas Learning Center,7,83.28,69.8,88.45,55.42,13.4,1,Yes,Personal,Moderate,On Track,79.12
+STU10166,Alangilan Senior High School,8,72.5,52.06,73.19,71.67,12.45,6,Yes,Personal,High,At Risk,62.62
+STU10167,Batangas City South National High School,9,69.89,55.0,63.53,69.32,9.74,1,No,Personal,High,At Risk,59.26
+STU10168,Alangilan Senior High School,12,71.6,82.75,81.41,56.4,7.57,1,Yes,Personal,Moderate,On Track,82.08
+STU10169,Batangas City East Integrated School,10,77.04,99.78,79.69,82.96,14.27,7,Yes,Personal,Moderate,On Track,89.74
+STU10170,Batangas City East Integrated School,12,68.39,50.79,96.69,83.2,19.64,1,Yes,Personal,Moderate,On Track,73.74
+STU10171,Batangas City East Integrated School,9,98.16,77.88,97.87,58.19,9.07,7,Yes,Shared,Moderate,On Track,87.88
+STU10172,Balagtas Learning Center,9,79.17,87.55,82.44,69.27,8.45,2,Yes,Personal,Moderate,On Track,85.0
+STU10173,Balagtas Learning Center,9,93.31,91.34,89.98,94.28,9.13,6,Yes,Personal,Low,On Track,90.66
+STU10174,Kumintang Ibaba Integrated School,12,99.1,77.26,88.58,81.2,9.09,7,Yes,Unknown,Moderate,On Track,82.92
+STU10175,Pallocan West National High School,12,67.83,81.0,72.02,73.54,19.82,0,No,Unknown,High,At Risk,76.51
+STU10176,Balagtas Learning Center,12,87.81,84.84,83.75,75.93,14.43,2,No,Personal,Low,On Track,84.3
+STU10177,Batangas City South National High School,11,95.5,92.95,49.3,64.37,7.82,4,No,Personal,High,At Risk,71.12
+STU10178,Batangas City Science Academy,10,87.2,56.11,86.69,91.53,8.06,6,No,Shared,Moderate,On Track,71.4
+STU10179,Pallocan West National High School,10,80.02,96.31,97.9,96.13,9.19,1,Yes,Personal,Low,On Track,97.1
+STU10180,Batangas City Science Academy,12,80.09,51.3,49.67,95.98,1.7,1,Yes,Personal,Moderate,On Track,50.48
+STU10181,Batangas City South National High School,8,66.26,91.81,90.99,65.08,11.03,2,No,Personal,Moderate,On Track,91.4
+STU10182,Pallocan West National High School,9,83.71,53.84,96.31,68.98,16.42,1,No,Personal,Moderate,On Track,75.08
+STU10183,Kumintang Ibaba Integrated School,12,99.77,59.73,57.44,62.23,13.55,2,No,Unknown,High,At Risk,58.58
+STU10184,Pallocan West National High School,9,98.55,50.19,73.86,68.82,4.77,1,Yes,Shared,Moderate,On Track,62.02
+STU10185,Pallocan West National High School,8,66.41,72.26,96.03,69.98,14.83,6,Yes,Unknown,High,At Risk,84.15
+STU10186,Batangas City South National High School,10,89.7,66.72,97.81,83.49,14.67,6,No,Shared,Moderate,On Track,82.26
+STU10187,Alangilan Senior High School,8,75.56,58.3,52.03,63.53,5.99,1,No,Personal,High,At Risk,55.16
+STU10188,Batangas City South National High School,12,96.6,72.55,64.2,96.37,12.83,4,Yes,Shared,Moderate,On Track,68.38
+STU10189,Alangilan Senior High School,12,66.58,70.12,83.4,59.64,12.61,5,No,Shared,High,At Risk,76.76
+STU10190,Kumintang Ibaba Integrated School,8,97.76,88.38,57.19,55.31,16.96,5,Yes,Personal,Moderate,On Track,72.78
+STU10191,Kumintang Ibaba Integrated School,10,94.31,94.66,62.86,93.47,3.59,7,No,Personal,High,At Risk,78.76
+STU10192,Kumintang Ibaba Integrated School,12,69.11,82.63,46.28,86.67,4.7,5,Yes,Personal,High,At Risk,64.46
+STU10193,Alangilan Senior High School,11,67.09,56.22,53.44,70.99,10.23,5,No,Personal,High,At Risk,54.83
+STU10194,Batangas City Science Academy,8,94.21,64.77,75.93,81.8,1.84,0,Yes,Personal,Moderate,On Track,70.35
+STU10195,Batangas City East Integrated School,10,70.45,95.67,80.92,65.06,8.9,0,Yes,Personal,Moderate,On Track,88.3
+STU10196,Alangilan Senior High School,10,83.72,54.44,80.69,62.58,15.98,4,Yes,Personal,Moderate,On Track,67.56
+STU10197,Batangas City East Integrated School,10,97.05,70.34,87.81,76.2,3.83,7,Yes,Personal,Moderate,On Track,79.08
+STU10198,Alangilan Senior High School,7,84.86,97.13,67.84,70.89,9.74,3,Yes,Personal,Moderate,On Track,82.48
+STU10199,Batangas City Science Academy,8,78.9,97.53,60.04,82.69,19.81,5,No,Personal,High,At Risk,78.78
+STU10200,Alangilan Senior High School,12,80.58,70.56,45.86,64.82,10.61,1,Yes,Personal,Moderate,On Track,58.21
+STU10201,Batangas City Science Academy,8,67.21,83.37,56.36,84.83,10.47,3,No,Unknown,High,At Risk,69.87
+STU10202,Pallocan West National High School,8,98.91,72.84,62.18,89.51,11.62,6,Yes,Personal,Moderate,On Track,67.51
+STU10203,Kumintang Ibaba Integrated School,8,75.87,87.67,54.8,62.5,4.53,5,Yes,Personal,High,At Risk,71.24
+STU10204,Pallocan West National High School,8,71.63,51.58,46.11,56.97,3.8,0,Yes,Personal,High,At Risk,48.84
+STU10205,Batangas City South National High School,7,75.01,57.21,53.66,74.78,13.87,7,Yes,Shared,High,At Risk,55.44
+STU10206,Balagtas Learning Center,9,98.75,80.71,81.64,89.83,8.52,7,Yes,Personal,Low,On Track,81.18
+STU10207,Batangas City Science Academy,12,68.3,61.63,79.63,84.29,6.51,3,Yes,Personal,Moderate,On Track,70.63
+STU10208,Batangas City South National High School,7,95.36,83.3,96.46,86.58,1.6,2,No,Personal,Moderate,On Track,89.88
+STU10209,Balagtas Learning Center,8,89.77,67.56,88.9,73.13,17.07,4,Yes,Shared,Moderate,On Track,78.23
+STU10210,Batangas City South National High School,7,94.05,94.33,76.23,65.57,1.61,6,No,Unknown,High,At Risk,85.28
+STU10211,Balagtas Learning Center,10,99.16,90.96,52.57,78.93,15.25,3,Yes,Personal,Low,On Track,71.76
+STU10212,Balagtas Learning Center,8,94.48,74.64,76.02,64.2,8.26,0,Yes,Personal,Low,On Track,75.33
+STU10213,Pallocan West National High School,11,98.02,88.64,48.39,87.68,12.38,0,Yes,Personal,Low,On Track,68.52
+STU10214,Balagtas Learning Center,10,69.44,63.56,68.7,63.86,5.71,6,Yes,Personal,High,At Risk,66.13
+STU10215,Batangas City South National High School,11,92.85,74.71,66.46,68.11,3.95,6,Yes,Shared,High,At Risk,70.58
+STU10216,Batangas City East Integrated School,10,84.1,59.87,68.53,77.79,11.13,6,Yes,Unknown,Moderate,On Track,64.2
+STU10217,Batangas City East Integrated School,9,84.02,93.04,60.39,76.9,14.22,1,Yes,Unknown,Moderate,On Track,76.72
+STU10218,Pallocan West National High School,12,96.46,91.15,82.72,82.04,4.71,1,Yes,Shared,Low,On Track,86.94
+STU10219,Batangas City Science Academy,9,99.01,95.11,91.25,74.69,9.29,3,Yes,Personal,Low,On Track,93.18
+STU10220,Batangas City East Integrated School,12,89.67,93.87,87.27,96.38,9.45,1,Yes,Unknown,Low,On Track,90.57
+STU10221,Pallocan West National High School,12,81.9,97.98,79.53,92.8,5.1,3,Yes,Personal,Low,On Track,88.76
+STU10222,Kumintang Ibaba Integrated School,10,80.97,61.42,74.61,94.56,11.74,4,No,Personal,Moderate,On Track,68.02
+STU10223,Batangas City South National High School,11,78.52,96.59,46.71,83.33,3.77,2,Yes,Shared,Moderate,On Track,71.65
+STU10224,Balagtas Learning Center,8,77.66,78.56,84.76,83.58,10.69,0,Yes,Personal,Low,On Track,81.66
+STU10225,Alangilan Senior High School,11,78.7,71.12,74.97,82.41,3.16,3,Yes,Shared,Moderate,On Track,73.04
+STU10226,Balagtas Learning Center,11,68.14,78.02,59.89,74.57,10.23,5,Yes,Unknown,High,At Risk,68.96
+STU10227,Kumintang Ibaba Integrated School,12,67.71,67.13,63.03,69.49,6.92,4,Yes,Shared,High,At Risk,65.08
+STU10228,Pallocan West National High School,8,92.3,64.43,96.46,81.64,9.59,2,No,Shared,Moderate,On Track,80.44
+STU10229,Batangas City South National High School,11,80.61,62.07,79.34,56.15,9.24,2,Yes,Personal,Moderate,On Track,70.7
+STU10230,Pallocan West National High School,9,97.57,54.12,71.18,55.34,18.25,4,Yes,Personal,Moderate,On Track,62.65
+STU10231,Balagtas Learning Center,8,86.43,74.83,79.15,93.32,10.31,1,Yes,Shared,Low,On Track,76.99
+STU10232,Batangas City East Integrated School,8,66.23,94.39,67.76,57.09,16.55,6,Yes,Personal,High,At Risk,81.08
+STU10233,Balagtas Learning Center,10,70.51,81.51,70.86,78.62,5.29,6,Yes,Unknown,Moderate,On Track,76.18
+STU10234,Pallocan West National High School,8,72.2,76.05,60.97,82.67,7.69,0,Yes,Personal,Moderate,On Track,68.51
+STU10235,Balagtas Learning Center,7,99.15,71.43,69.19,63.92,2.43,7,No,Personal,High,At Risk,70.31
+STU10236,Kumintang Ibaba Integrated School,9,72.65,73.22,82.71,95.31,8.99,0,Yes,Personal,Low,On Track,77.96
+STU10237,Pallocan West National High School,10,83.05,60.46,47.2,63.55,13.71,3,Yes,Shared,Moderate,On Track,53.83
+STU10238,Alangilan Senior High School,8,97.77,91.15,88.73,94.8,16.93,5,Yes,Shared,Low,On Track,89.94
+STU10239,Kumintang Ibaba Integrated School,12,99.2,59.92,60.56,89.33,11.75,2,No,Unknown,High,At Risk,60.24
+STU10240,Batangas City East Integrated School,11,73.27,85.83,82.54,65.83,13.16,1,Yes,Personal,Moderate,On Track,84.18
+STU10241,Kumintang Ibaba Integrated School,10,66.72,88.0,80.35,61.78,4.37,0,Yes,Personal,Moderate,On Track,84.18
+STU10242,Batangas City East Integrated School,12,70.38,78.74,80.89,69.23,1.71,5,No,Personal,High,At Risk,79.82
+STU10243,Kumintang Ibaba Integrated School,9,67.22,93.15,78.45,72.91,16.04,0,Yes,Personal,Moderate,On Track,85.8
+STU10244,Kumintang Ibaba Integrated School,7,71.83,64.55,97.75,66.06,4.17,3,No,Personal,High,At Risk,81.15
+STU10245,Batangas City East Integrated School,7,84.9,94.08,72.96,99.95,2.73,3,Yes,Personal,Low,On Track,83.52
+STU10246,Balagtas Learning Center,12,96.94,86.47,85.28,65.33,18.81,7,Yes,Personal,Moderate,On Track,85.88
+STU10247,Alangilan Senior High School,12,83.8,89.94,83.8,92.38,19.31,7,No,Personal,Moderate,On Track,86.87
+STU10248,Balagtas Learning Center,11,86.91,83.23,57.99,62.16,12.71,6,Yes,Personal,Moderate,On Track,70.61
+STU10249,Batangas City East Integrated School,7,72.07,92.32,60.58,99.11,8.19,5,Yes,Shared,Moderate,On Track,76.45
+STU10250,Batangas City South National High School,8,93.02,99.65,68.32,65.15,16.83,4,Yes,Personal,Moderate,On Track,83.98
+STU10251,Pallocan West National High School,7,86.62,71.01,60.27,73.98,4.89,2,Yes,Personal,Moderate,On Track,65.64
+STU10252,Batangas City South National High School,7,95.24,90.7,65.17,80.14,9.16,1,No,Shared,Moderate,On Track,77.94
+STU10253,Alangilan Senior High School,8,98.21,87.23,66.5,60.41,7.78,7,Yes,Shared,Moderate,On Track,76.87
+STU10254,Kumintang Ibaba Integrated School,10,77.18,72.64,78.21,91.76,18.34,3,No,Shared,Moderate,On Track,75.42
+STU10255,Batangas City South National High School,7,68.17,96.35,57.09,67.36,18.48,3,Yes,Personal,Moderate,On Track,76.72
+STU10256,Kumintang Ibaba Integrated School,12,72.91,69.72,89.24,79.72,13.37,1,Yes,Personal,Moderate,On Track,79.48
+STU10257,Batangas City East Integrated School,9,80.32,78.27,69.06,79.73,3.1,2,Yes,Unknown,Moderate,On Track,73.66
+STU10258,Batangas City South National High School,8,98.1,55.3,83.84,82.12,10.16,5,Yes,Personal,Moderate,On Track,69.57
+STU10259,Kumintang Ibaba Integrated School,10,78.24,61.29,49.48,57.5,5.66,3,No,Personal,High,At Risk,55.38
+STU10260,Balagtas Learning Center,11,91.98,92.03,70.85,62.59,17.81,4,Yes,Unknown,Moderate,On Track,81.44
+STU10261,Batangas City South National High School,8,83.92,69.83,46.55,62.25,3.63,1,Yes,Personal,High,At Risk,58.19
+STU10262,Alangilan Senior High School,7,71.4,69.7,82.18,68.59,2.03,0,Yes,Shared,High,At Risk,75.94
+STU10263,Batangas City Science Academy,7,76.23,62.3,63.9,61.52,14.38,7,Yes,Shared,High,At Risk,63.1
+STU10264,Batangas City Science Academy,12,87.86,74.58,97.21,96.49,9.61,3,No,Personal,Low,On Track,85.9
+STU10265,Kumintang Ibaba Integrated School,7,88.55,90.29,62.83,78.08,16.93,2,Yes,Shared,Low,On Track,76.56
+STU10266,Pallocan West National High School,10,80.22,94.76,76.01,83.06,2.42,2,Yes,Personal,Low,On Track,85.38
+STU10267,Alangilan Senior High School,9,73.0,53.51,59.16,71.09,16.22,5,Yes,Shared,High,At Risk,56.33
+STU10268,Kumintang Ibaba Integrated School,11,90.27,78.74,79.11,67.43,1.71,4,Yes,Unknown,High,At Risk,78.92
+STU10269,Kumintang Ibaba Integrated School,7,70.91,73.36,70.69,77.64,1.53,3,No,Shared,Moderate,On Track,72.03
+STU10270,Alangilan Senior High School,12,97.78,80.71,65.38,68.24,9.76,7,Yes,Personal,Moderate,On Track,73.04
+STU10271,Batangas City East Integrated School,11,71.58,72.36,56.2,70.46,5.2,7,Yes,Shared,High,At Risk,64.28
+STU10272,Batangas City South National High School,9,68.76,69.93,51.13,75.37,12.28,1,Yes,Unknown,High,At Risk,60.53
+STU10273,Batangas City Science Academy,8,82.42,73.59,51.59,77.76,1.49,5,Yes,Personal,Moderate,On Track,62.59
+STU10274,Alangilan Senior High School,12,83.18,79.1,99.95,99.29,1.67,7,No,Personal,Moderate,On Track,89.52
+STU10275,Pallocan West National High School,8,82.79,75.05,67.68,65.05,14.82,3,Yes,Personal,Moderate,On Track,71.37
+STU10276,Pallocan West National High School,9,80.28,73.61,45.11,76.96,4.99,0,Yes,Shared,Moderate,On Track,59.36
+STU10277,Balagtas Learning Center,9,99.82,90.89,97.41,61.73,13.47,1,Yes,Personal,Low,On Track,94.15
+STU10278,Batangas City East Integrated School,8,82.02,87.28,46.1,70.75,15.25,5,No,Personal,High,At Risk,66.69
+STU10279,Batangas City East Integrated School,9,81.73,67.07,68.02,87.28,2.13,7,No,Unknown,High,At Risk,67.54
+STU10280,Batangas City South National High School,7,79.76,90.03,84.46,62.85,15.63,1,Yes,Unknown,Moderate,On Track,87.24
+STU10281,Pallocan West National High School,7,67.34,92.68,95.3,81.16,6.1,4,Yes,Unknown,Moderate,On Track,93.99
+STU10282,Kumintang Ibaba Integrated School,8,85.75,57.67,84.21,73.75,8.4,3,Yes,Personal,Moderate,On Track,70.94
+STU10283,Pallocan West National High School,7,72.98,79.13,70.5,57.32,2.65,2,Yes,Personal,Moderate,On Track,74.82
+STU10284,Pallocan West National High School,9,87.32,64.27,98.59,96.99,16.93,5,Yes,Personal,Moderate,On Track,81.43
+STU10285,Batangas City Science Academy,12,66.78,86.96,47.16,73.61,11.65,7,Yes,Personal,High,At Risk,67.06
+STU10286,Batangas City South National High School,7,99.35,61.94,99.28,90.28,10.59,1,No,Shared,Moderate,On Track,80.61
+STU10287,Kumintang Ibaba Integrated School,7,81.42,83.57,91.72,73.73,19.4,0,Yes,Personal,Low,On Track,87.64
+STU10288,Pallocan West National High School,7,96.39,62.76,96.09,97.18,7.36,2,Yes,Personal,Low,On Track,79.42
+STU10289,Pallocan West National High School,10,81.64,75.56,59.01,68.07,17.92,2,Yes,Personal,Moderate,On Track,67.28
+STU10290,Balagtas Learning Center,8,67.11,97.43,52.84,73.55,14.67,5,Yes,Personal,High,At Risk,75.14
+STU10291,Batangas City South National High School,9,93.78,69.07,81.48,89.15,18.64,4,Yes,Shared,Moderate,On Track,75.28
+STU10292,Batangas City Science Academy,7,87.69,93.79,73.37,70.47,18.25,0,Yes,Shared,Low,On Track,83.58
+STU10293,Alangilan Senior High School,8,92.36,99.35,73.77,71.4,19.83,2,No,Personal,Moderate,On Track,86.56
+STU10294,Pallocan West National High School,9,79.99,93.74,95.85,99.77,3.5,5,Yes,Personal,Moderate,On Track,94.79
+STU10295,Pallocan West National High School,9,87.33,58.29,79.1,80.0,16.12,3,No,Personal,Moderate,On Track,68.69
+STU10296,Balagtas Learning Center,10,94.97,90.98,62.11,86.02,16.29,4,Yes,Personal,Moderate,On Track,76.54
+STU10297,Pallocan West National High School,11,87.09,51.61,67.0,83.96,13.24,2,Yes,Unknown,Moderate,On Track,59.3
+STU10298,Batangas City South National High School,9,77.17,69.67,52.34,92.26,6.3,2,Yes,Shared,Moderate,On Track,61.0
+STU10299,Batangas City East Integrated School,12,88.19,93.54,55.58,93.78,19.34,1,No,Personal,Moderate,On Track,74.56
+STU10300,Alangilan Senior High School,10,88.51,84.44,52.88,80.35,4.88,0,Yes,Shared,Moderate,On Track,68.66
+STU10301,Balagtas Learning Center,8,98.62,76.64,89.57,68.26,10.49,0,Yes,Personal,Low,On Track,83.1
+STU10302,Batangas City East Integrated School,8,77.98,69.39,83.77,56.03,10.91,4,Yes,Personal,High,At Risk,76.58
+STU10303,Batangas City Science Academy,8,79.88,90.61,74.17,82.65,4.07,1,Yes,Personal,Moderate,On Track,82.39
+STU10304,Pallocan West National High School,10,93.42,85.48,65.59,92.15,14.73,4,Yes,Personal,Moderate,On Track,75.54
+STU10305,Batangas City East Integrated School,8,82.7,73.42,81.77,75.27,2.69,7,Yes,Personal,Moderate,On Track,77.6
+STU10306,Alangilan Senior High School,12,90.78,94.62,89.71,62.41,14.17,5,Yes,Shared,Moderate,On Track,92.16
+STU10307,Pallocan West National High School,9,81.09,61.5,93.47,67.96,17.12,4,No,Unknown,High,At Risk,77.48
+STU10308,Alangilan Senior High School,12,72.54,58.52,75.09,77.95,7.64,0,Yes,Personal,Moderate,On Track,66.81
+STU10309,Batangas City East Integrated School,11,91.08,82.14,90.09,92.65,14.48,3,Yes,Shared,Low,On Track,86.12
+STU10310,Kumintang Ibaba Integrated School,9,69.59,98.6,73.12,62.73,3.98,7,Yes,Personal,High,At Risk,85.86
+STU10311,Kumintang Ibaba Integrated School,8,71.95,62.36,71.1,82.55,17.07,3,Yes,Personal,Moderate,On Track,66.73
+STU10312,Batangas City East Integrated School,11,86.94,62.48,92.6,88.9,19.09,6,No,Personal,Moderate,On Track,77.54
+STU10313,Batangas City South National High School,8,91.15,56.97,66.25,97.12,3.9,5,Yes,Personal,High,At Risk,61.61
+STU10314,Batangas City South National High School,8,96.31,93.03,66.78,60.25,14.15,2,Yes,Personal,Moderate,On Track,79.9
+STU10315,Kumintang Ibaba Integrated School,12,74.54,61.32,61.77,96.69,10.61,1,No,Unknown,High,At Risk,61.54
+STU10316,Balagtas Learning Center,9,68.88,75.16,73.53,82.07,11.1,0,Yes,Shared,Low,On Track,74.34
+STU10317,Balagtas Learning Center,7,98.46,99.54,74.97,89.5,14.42,2,Yes,Personal,Low,On Track,87.26
+STU10318,Batangas City Science Academy,9,70.4,50.61,81.33,57.42,10.29,2,Yes,Shared,Moderate,On Track,65.97
+STU10319,Balagtas Learning Center,9,71.92,77.82,68.68,77.78,12.41,5,Yes,Personal,Moderate,On Track,73.25
+STU10320,Alangilan Senior High School,12,75.2,75.61,56.98,83.02,5.39,4,Yes,Shared,Moderate,On Track,66.3
+STU10321,Batangas City East Integrated School,11,83.53,90.37,92.68,68.81,8.19,3,Yes,Personal,Low,On Track,91.52
+STU10322,Kumintang Ibaba Integrated School,8,95.9,67.76,64.03,74.42,17.44,5,Yes,Personal,High,At Risk,65.9
+STU10323,Batangas City Science Academy,7,91.62,70.52,95.76,79.94,3.09,6,Yes,Shared,Moderate,On Track,83.14
+STU10324,Batangas City Science Academy,10,89.79,58.4,56.4,79.86,12.35,5,No,Personal,High,At Risk,57.4
+STU10325,Batangas City South National High School,7,71.13,87.04,75.8,56.88,4.5,7,Yes,Personal,High,At Risk,81.42
+STU10326,Batangas City South National High School,8,77.52,89.24,74.51,74.78,17.08,2,Yes,Personal,Moderate,On Track,81.88
+STU10327,Batangas City East Integrated School,7,81.74,56.83,90.58,64.62,12.0,6,Yes,Personal,Moderate,On Track,73.7
+STU10328,Batangas City East Integrated School,7,70.16,69.67,52.64,96.25,8.66,3,Yes,Personal,Moderate,On Track,61.16
+STU10329,Pallocan West National High School,12,74.57,94.65,95.05,98.95,5.75,1,Yes,Personal,Low,On Track,94.85
+STU10330,Pallocan West National High School,7,75.79,50.14,74.23,68.48,9.3,1,Yes,Personal,Moderate,On Track,62.18
+STU10331,Alangilan Senior High School,7,69.45,64.94,77.24,62.88,19.19,0,No,Personal,High,At Risk,71.09
+STU10332,Alangilan Senior High School,12,84.26,77.75,73.06,64.88,10.67,7,Yes,Personal,Moderate,On Track,75.4
+STU10333,Balagtas Learning Center,8,89.68,66.7,46.98,76.5,9.92,1,No,Personal,Moderate,On Track,56.84
+STU10334,Pallocan West National High School,11,67.45,63.6,72.34,94.35,15.18,6,Yes,Shared,Moderate,On Track,67.97
+STU10335,Balagtas Learning Center,7,81.84,73.0,59.5,77.5,8.2,6,Yes,Shared,Moderate,On Track,66.25
+STU10336,Batangas City Science Academy,7,92.38,59.08,63.85,57.49,9.12,3,Yes,Personal,Moderate,On Track,61.46
+STU10337,Alangilan Senior High School,7,91.18,76.48,80.7,56.79,7.4,7,Yes,Personal,Moderate,On Track,78.59
+STU10338,Batangas City South National High School,11,93.53,85.33,72.37,65.23,3.87,7,Yes,Personal,Moderate,On Track,78.85
+STU10339,Batangas City Science Academy,10,80.69,78.76,50.13,92.92,14.56,7,Yes,Personal,Moderate,On Track,64.45
+STU10340,Kumintang Ibaba Integrated School,9,93.72,54.66,49.02,82.97,17.59,3,Yes,Personal,Moderate,On Track,51.84
+STU10341,Alangilan Senior High School,8,73.43,92.22,55.21,80.33,18.21,2,Yes,Personal,Moderate,On Track,73.72
+STU10342,Kumintang Ibaba Integrated School,7,77.63,58.75,55.5,69.35,17.74,0,Yes,Shared,High,At Risk,57.12
+STU10343,Pallocan West National High School,10,71.17,88.24,78.46,96.82,9.58,6,Yes,Personal,Moderate,On Track,83.35
+STU10344,Batangas City Science Academy,8,81.36,68.03,54.78,69.9,6.4,6,Yes,Shared,High,At Risk,61.4
+STU10345,Batangas City South National High School,10,78.72,89.14,93.49,92.57,13.12,4,Yes,Personal,Moderate,On Track,91.32
+STU10346,Batangas City Science Academy,11,73.43,60.31,56.54,95.32,19.14,0,Yes,Personal,Moderate,On Track,58.42
+STU10347,Batangas City Science Academy,12,91.31,59.33,50.01,76.75,14.81,6,Yes,Shared,Moderate,On Track,54.67
+STU10348,Batangas City South National High School,9,75.98,74.85,93.17,95.24,10.4,2,No,Shared,Moderate,On Track,84.01
+STU10349,Batangas City South National High School,7,74.55,51.65,61.24,67.46,14.09,4,Yes,Personal,High,At Risk,56.44
+STU10350,Pallocan West National High School,8,69.58,61.26,68.4,84.63,15.68,5,Yes,Shared,Moderate,On Track,64.83
+STU10351,Batangas City East Integrated School,12,80.36,86.2,97.75,58.96,18.47,1,Yes,Personal,Low,On Track,91.98
+STU10352,Alangilan Senior High School,10,75.6,91.87,96.94,76.33,15.5,0,Yes,Personal,Low,On Track,94.4
+STU10353,Pallocan West National High School,10,77.92,54.04,84.32,64.78,9.23,0,No,Shared,High,At Risk,69.18
+STU10354,Batangas City Science Academy,9,73.26,94.1,48.79,57.82,6.2,7,Yes,Shared,High,At Risk,71.44
+STU10355,Batangas City Science Academy,7,91.71,89.88,77.63,55.17,10.5,7,No,Personal,Moderate,On Track,83.76
+STU10356,Batangas City South National High School,12,97.55,93.48,99.4,69.61,7.24,3,No,Unknown,Moderate,On Track,96.44
+STU10357,Batangas City Science Academy,11,82.43,84.92,97.08,81.53,18.91,3,Yes,Shared,Low,On Track,91.0
+STU10358,Batangas City East Integrated School,12,87.5,83.71,50.83,75.49,10.65,3,Yes,Personal,Low,On Track,67.27
+STU10359,Balagtas Learning Center,12,95.35,76.25,66.78,68.58,9.97,2,Yes,Personal,Moderate,On Track,71.52
+STU10360,Balagtas Learning Center,8,99.96,82.64,62.35,99.6,7.62,4,Yes,Personal,Moderate,On Track,72.5
+STU10361,Batangas City Science Academy,8,86.47,95.96,52.14,97.28,13.15,2,Yes,Personal,Low,On Track,74.05
+STU10362,Batangas City South National High School,8,96.14,55.03,83.21,60.65,10.88,4,Yes,Shared,Moderate,On Track,69.12
+STU10363,Batangas City Science Academy,12,96.8,65.79,60.06,73.68,3.45,3,Yes,Personal,High,At Risk,62.92
+STU10364,Batangas City East Integrated School,10,92.7,53.62,63.97,84.2,17.51,5,Yes,Shared,Moderate,On Track,58.8
+STU10365,Pallocan West National High School,9,81.13,97.24,49.97,88.01,7.82,7,Yes,Personal,Moderate,On Track,73.6
+STU10366,Pallocan West National High School,12,67.84,72.26,72.39,71.49,9.22,1,Yes,Shared,Moderate,On Track,72.32
+STU10367,Alangilan Senior High School,10,65.55,83.77,53.7,88.58,4.91,0,No,Shared,High,At Risk,68.74
+STU10368,Batangas City East Integrated School,12,81.7,92.06,68.76,60.59,11.51,4,Yes,Shared,Moderate,On Track,80.41
+STU10369,Balagtas Learning Center,12,82.3,99.55,52.88,69.93,14.34,0,Yes,Shared,Moderate,On Track,76.22
+STU10370,Alangilan Senior High School,7,79.26,58.09,97.46,87.24,17.74,1,No,Shared,Moderate,On Track,77.78
+STU10371,Kumintang Ibaba Integrated School,9,84.89,89.98,52.97,83.16,1.98,6,Yes,Personal,Moderate,On Track,71.47
+STU10372,Alangilan Senior High School,11,84.33,94.37,73.7,92.67,19.49,3,Yes,Shared,Low,On Track,84.04
+STU10373,Alangilan Senior High School,11,94.28,52.44,55.83,57.11,14.37,4,Yes,Unknown,High,At Risk,54.14
+STU10374,Batangas City Science Academy,7,68.8,87.7,49.2,62.85,6.4,6,Yes,Personal,High,At Risk,68.45
+STU10375,Batangas City East Integrated School,8,72.88,67.74,56.13,57.18,4.89,1,No,Personal,High,At Risk,61.94
+STU10376,Balagtas Learning Center,10,92.76,82.43,48.01,63.65,6.63,3,Yes,Unknown,Moderate,On Track,65.22
+STU10377,Balagtas Learning Center,11,94.67,75.7,52.67,55.19,17.64,0,Yes,Personal,Moderate,On Track,64.18
+STU10378,Alangilan Senior High School,7,99.82,62.99,72.14,77.69,6.54,3,Yes,Personal,Low,On Track,67.56
+STU10379,Batangas City South National High School,10,95.55,56.76,80.85,78.77,9.79,1,Yes,Personal,Low,On Track,68.8
+STU10380,Batangas City East Integrated School,8,96.15,55.85,49.8,84.61,14.41,7,Yes,Personal,Moderate,On Track,52.82
+STU10381,Batangas City Science Academy,8,76.0,55.17,69.26,72.32,17.57,2,Yes,Personal,Moderate,On Track,62.22
+STU10382,Batangas City Science Academy,10,79.06,81.89,76.97,55.14,13.51,1,Yes,Personal,Moderate,On Track,79.43
+STU10383,Batangas City South National High School,9,74.38,67.57,57.88,85.33,15.31,0,Yes,Unknown,High,At Risk,62.72
+STU10384,Batangas City East Integrated School,10,86.22,60.83,65.46,57.44,4.29,1,Yes,Personal,High,At Risk,63.14
+STU10385,Batangas City East Integrated School,8,97.86,84.59,48.95,93.98,17.67,1,No,Personal,Moderate,On Track,66.77
+STU10386,Batangas City East Integrated School,11,77.06,84.34,57.11,56.02,6.24,1,Yes,Shared,Moderate,On Track,70.72
+STU10387,Balagtas Learning Center,7,84.5,76.96,70.67,78.87,3.44,5,Yes,Shared,Moderate,On Track,73.82
+STU10388,Batangas City Science Academy,12,75.37,96.75,99.47,95.27,19.55,7,Yes,Personal,Moderate,On Track,98.11
+STU10389,Batangas City South National High School,7,70.94,69.27,99.79,80.76,4.83,6,Yes,Personal,High,At Risk,84.53
+STU10390,Balagtas Learning Center,11,71.83,91.79,98.88,82.38,3.6,7,Yes,Personal,Moderate,On Track,95.34
+STU10391,Batangas City South National High School,9,67.03,53.76,68.27,85.67,12.89,7,No,Shared,High,At Risk,61.02
+STU10392,Alangilan Senior High School,9,98.23,86.99,49.44,60.51,7.06,3,Yes,Personal,Moderate,On Track,68.22
+STU10393,Kumintang Ibaba Integrated School,7,79.1,99.42,62.8,85.37,3.53,3,No,Personal,High,At Risk,81.11
+STU10394,Balagtas Learning Center,11,94.19,92.33,58.07,94.62,12.42,5,No,Shared,Moderate,On Track,75.2
+STU10395,Batangas City Science Academy,7,88.85,78.98,45.78,98.84,15.42,2,Yes,Shared,Low,On Track,62.38
+STU10396,Batangas City East Integrated School,10,71.72,81.34,50.24,74.94,16.07,4,Yes,Personal,High,At Risk,65.79
+STU10397,Batangas City South National High School,11,71.14,67.66,69.93,70.5,3.95,7,Yes,Shared,High,At Risk,68.8
+STU10398,Batangas City South National High School,12,93.42,83.97,63.68,88.9,11.58,1,Yes,Shared,Low,On Track,73.82
+STU10399,Alangilan Senior High School,11,74.26,88.52,54.92,79.43,16.46,6,Yes,Shared,Moderate,On Track,71.72
+STU10400,Batangas City Science Academy,8,96.96,99.91,84.39,66.58,4.06,7,Yes,Shared,Moderate,On Track,92.15
+STU10401,Balagtas Learning Center,11,69.9,74.62,64.64,62.75,4.95,4,No,Shared,High,At Risk,69.63
+STU10402,Alangilan Senior High School,11,88.72,53.07,91.85,62.66,1.05,2,Yes,Personal,Moderate,On Track,72.46
+STU10403,Batangas City Science Academy,8,93.51,79.79,58.25,75.66,10.97,2,Yes,Personal,Low,On Track,69.02
+STU10404,Pallocan West National High School,7,73.23,55.95,74.61,62.66,4.7,1,Yes,Shared,High,At Risk,65.28
+STU10405,Pallocan West National High School,12,74.67,62.24,55.13,55.89,14.76,2,Yes,Personal,High,At Risk,58.68
+STU10406,Pallocan West National High School,7,98.76,66.44,72.24,57.34,19.28,5,Yes,Personal,Moderate,On Track,69.34
+STU10407,Batangas City South National High School,10,74.26,86.55,53.39,96.84,4.97,4,Yes,Personal,High,At Risk,69.97
+STU10408,Batangas City Science Academy,8,80.05,59.19,53.89,58.28,13.33,1,Yes,Shared,Moderate,On Track,56.54
+STU10409,Batangas City East Integrated School,7,80.14,58.29,78.67,58.29,5.02,4,No,Shared,High,At Risk,68.48
+STU10410,Batangas City South National High School,11,73.86,52.25,59.51,75.3,1.34,6,Yes,Personal,High,At Risk,55.88
+STU10411,Batangas City South National High School,7,92.15,93.66,54.48,66.03,15.41,0,No,Personal,Moderate,On Track,74.07
+STU10412,Batangas City South National High School,11,92.01,84.68,96.14,98.32,9.25,0,Yes,Personal,Low,On Track,90.41
+STU10413,Batangas City East Integrated School,11,78.24,52.0,47.37,95.99,18.99,7,Yes,Unknown,High,At Risk,49.68
+STU10414,Batangas City East Integrated School,7,94.23,51.41,76.08,73.21,11.15,5,Yes,Shared,Moderate,On Track,63.74
+STU10415,Kumintang Ibaba Integrated School,8,72.46,77.93,75.15,75.19,3.99,4,Yes,Personal,Moderate,On Track,76.54
+STU10416,Batangas City Science Academy,11,65.15,64.13,58.78,71.88,9.55,7,No,Personal,High,At Risk,61.46
+STU10417,Batangas City East Integrated School,10,84.99,79.84,69.9,56.7,4.85,4,Yes,Shared,Moderate,On Track,74.87
+STU10418,Alangilan Senior High School,7,99.79,71.73,49.83,68.18,17.68,4,Yes,Personal,Moderate,On Track,60.78
+STU10419,Pallocan West National High School,12,66.35,96.17,84.67,60.52,14.13,1,Yes,Unknown,Moderate,On Track,90.42
+STU10420,Batangas City Science Academy,8,72.28,64.39,57.19,59.61,7.48,6,Yes,Personal,High,At Risk,60.79
+STU10421,Kumintang Ibaba Integrated School,7,83.16,83.96,55.64,80.24,11.03,6,Yes,Personal,Moderate,On Track,69.8
+STU10422,Balagtas Learning Center,12,93.35,52.7,62.32,59.44,13.72,2,Yes,Personal,Moderate,On Track,57.51
+STU10423,Kumintang Ibaba Integrated School,7,68.12,97.79,94.63,59.63,15.87,5,No,Personal,High,At Risk,96.21
+STU10424,Alangilan Senior High School,10,78.83,99.04,88.81,76.62,2.52,5,Yes,Personal,Moderate,On Track,93.93
+STU10425,Batangas City South National High School,12,91.15,86.95,97.08,74.9,1.43,0,Yes,Shared,Moderate,On Track,92.02
+STU10426,Batangas City Science Academy,10,78.0,73.26,80.86,61.19,3.17,1,Yes,Personal,Moderate,On Track,77.06
+STU10427,Balagtas Learning Center,10,71.61,61.0,81.46,55.2,8.5,4,Yes,Personal,High,At Risk,71.23
+STU10428,Batangas City East Integrated School,9,71.84,90.63,71.4,63.68,9.87,4,No,Shared,High,At Risk,81.02
+STU10429,Balagtas Learning Center,7,79.35,86.82,94.79,65.62,3.59,5,Yes,Shared,High,At Risk,90.8
+STU10430,Batangas City East Integrated School,10,81.78,61.1,73.1,91.01,8.81,2,Yes,Personal,Low,On Track,67.1
+STU10431,Balagtas Learning Center,12,95.16,72.56,64.53,96.19,9.39,6,Yes,Personal,Moderate,On Track,68.54
+STU10432,Balagtas Learning Center,7,87.48,73.14,80.22,73.27,3.07,3,No,Personal,Moderate,On Track,76.68
+STU10433,Batangas City East Integrated School,12,89.16,91.32,75.04,73.23,18.42,1,Yes,Personal,Low,On Track,83.18
+STU10434,Pallocan West National High School,9,99.4,84.19,51.82,87.06,12.38,0,No,Shared,Moderate,On Track,68.0
+STU10435,Batangas City East Integrated School,10,79.41,82.16,66.6,83.21,8.38,7,Yes,Personal,Moderate,On Track,74.38
+STU10436,Pallocan West National High School,7,79.12,82.49,62.23,63.29,10.63,5,No,Personal,High,At Risk,72.36
+STU10437,Batangas City Science Academy,10,97.32,63.52,91.58,59.85,6.97,3,Yes,Shared,Moderate,On Track,77.55
+STU10438,Batangas City East Integrated School,8,73.61,68.59,65.84,74.69,17.23,1,Yes,Personal,High,At Risk,67.22
+STU10439,Alangilan Senior High School,8,90.54,52.28,90.19,80.42,11.93,0,Yes,Personal,Low,On Track,71.24
+STU10440,Batangas City Science Academy,11,91.41,89.35,69.33,61.24,10.4,1,Yes,Personal,Low,On Track,79.34
+STU10441,Alangilan Senior High School,7,68.42,71.65,86.44,68.2,18.31,0,No,Unknown,High,At Risk,79.04
+STU10442,Batangas City East Integrated School,9,81.39,71.91,52.44,68.77,16.92,4,No,Shared,High,At Risk,62.18
+STU10443,Pallocan West National High School,10,72.02,62.27,95.86,66.76,16.44,1,Yes,Personal,Moderate,On Track,79.06
+STU10444,Pallocan West National High School,7,71.49,60.47,71.43,75.73,5.29,1,No,Shared,Moderate,On Track,65.95
+STU10445,Kumintang Ibaba Integrated School,8,81.23,79.39,59.29,84.39,3.91,2,Yes,Personal,Moderate,On Track,69.34
+STU10446,Alangilan Senior High School,9,75.13,61.63,58.28,77.92,14.11,5,Yes,Personal,High,At Risk,59.96
+STU10447,Batangas City Science Academy,10,92.86,53.21,59.58,64.07,9.9,3,Yes,Personal,Moderate,On Track,56.4
+STU10448,Pallocan West National High School,12,96.77,88.38,65.17,59.63,13.99,1,Yes,Personal,Moderate,On Track,76.78
+STU10449,Alangilan Senior High School,12,93.1,68.82,84.46,91.98,15.45,5,Yes,Personal,Moderate,On Track,76.64
+STU10450,Batangas City Science Academy,8,74.31,69.01,97.23,76.57,6.61,3,Yes,Unknown,Moderate,On Track,83.12
+STU10451,Batangas City Science Academy,7,74.59,71.57,81.8,57.8,6.41,1,Yes,Personal,Moderate,On Track,76.68
+STU10452,Pallocan West National High School,7,73.92,90.75,75.09,66.62,10.33,5,Yes,Shared,Moderate,On Track,82.92
+STU10453,Batangas City East Integrated School,10,69.73,66.04,69.67,91.18,6.2,7,No,Shared,High,At Risk,67.86
+STU10454,Kumintang Ibaba Integrated School,7,98.03,87.9,90.55,88.83,13.68,4,Yes,Personal,Low,On Track,89.22
+STU10455,Pallocan West National High School,8,79.07,96.98,91.73,94.41,15.19,1,Yes,Personal,Low,On Track,94.36
+STU10456,Batangas City South National High School,12,72.86,83.04,61.12,82.09,9.97,2,Yes,Personal,Moderate,On Track,72.08
+STU10457,Kumintang Ibaba Integrated School,12,94.63,71.58,97.44,74.03,14.75,4,Yes,Personal,Moderate,On Track,84.51
+STU10458,Balagtas Learning Center,12,78.97,87.39,66.73,74.2,10.7,7,Yes,Personal,High,At Risk,77.06
+STU10459,Batangas City East Integrated School,8,66.23,72.89,89.0,63.73,14.54,7,Yes,Unknown,High,At Risk,80.94
+STU10460,Balagtas Learning Center,10,70.67,70.72,98.18,84.29,5.27,7,Yes,Shared,Moderate,On Track,84.45
+STU10461,Batangas City East Integrated School,10,87.37,76.26,83.7,81.33,15.04,6,Yes,Personal,Low,On Track,79.98
+STU10462,Balagtas Learning Center,8,92.4,65.89,53.89,61.97,14.59,4,No,Personal,High,At Risk,59.89
+STU10463,Alangilan Senior High School,10,72.38,55.21,77.24,94.85,6.07,5,No,Personal,High,At Risk,66.22
+STU10464,Batangas City East Integrated School,10,97.11,70.74,51.53,71.58,11.56,5,Yes,Unknown,High,At Risk,61.14
+STU10465,Batangas City Science Academy,9,94.78,56.19,88.4,57.24,17.25,5,No,Personal,High,At Risk,72.3
+STU10466,Batangas City South National High School,11,94.69,70.52,60.47,69.75,5.74,5,No,Personal,High,At Risk,65.5
+STU10467,Kumintang Ibaba Integrated School,11,72.97,77.85,83.24,94.14,14.98,1,Yes,Personal,Low,On Track,80.54
+STU10468,Batangas City South National High School,10,66.77,96.54,95.05,96.26,19.13,7,Yes,Personal,Moderate,On Track,95.8
+STU10469,Batangas City Science Academy,11,95.36,51.81,54.96,77.07,17.46,0,Yes,Personal,Moderate,On Track,53.39
+STU10470,Balagtas Learning Center,11,75.7,81.07,66.61,98.04,8.63,3,Yes,Shared,Moderate,On Track,73.84
+STU10471,Balagtas Learning Center,10,86.66,72.89,80.59,94.39,12.54,3,Yes,Personal,Low,On Track,76.74
+STU10472,Pallocan West National High School,8,91.6,51.01,68.08,92.14,19.84,7,No,Personal,Moderate,On Track,59.54
+STU10473,Pallocan West National High School,11,69.49,62.48,54.62,93.69,11.8,0,Yes,Personal,Moderate,On Track,58.55
+STU10474,Kumintang Ibaba Integrated School,11,92.33,55.92,46.6,72.18,3.19,3,Yes,Personal,High,At Risk,51.26
+STU10475,Balagtas Learning Center,12,97.85,60.84,67.36,89.04,1.86,2,Yes,Unknown,High,At Risk,64.1
+STU10476,Balagtas Learning Center,7,90.49,63.73,80.71,80.98,16.02,0,Yes,Personal,Low,On Track,72.22
+STU10477,Batangas City East Integrated School,9,80.44,70.07,76.57,87.39,9.05,1,Yes,Shared,Low,On Track,73.32
+STU10478,Kumintang Ibaba Integrated School,12,95.68,76.45,53.59,63.0,5.69,3,No,Personal,Moderate,On Track,65.02
+STU10479,Batangas City East Integrated School,10,83.46,50.05,69.79,87.91,7.61,7,Yes,Shared,Moderate,On Track,59.92
+STU10480,Alangilan Senior High School,12,91.07,58.09,65.32,98.09,15.39,3,Yes,Unknown,Moderate,On Track,61.7
+STU10481,Balagtas Learning Center,7,93.72,54.68,60.08,68.62,9.84,7,Yes,Personal,High,At Risk,57.38
+STU10482,Batangas City South National High School,7,91.23,77.48,85.11,99.38,17.5,5,Yes,Unknown,Moderate,On Track,81.3
+STU10483,Balagtas Learning Center,11,75.07,66.45,62.03,72.03,14.96,6,Yes,Shared,High,At Risk,64.24
+STU10484,Pallocan West National High School,9,69.12,77.42,74.71,63.99,19.51,6,Yes,Shared,Moderate,On Track,76.06
+STU10485,Batangas City South National High School,10,73.34,61.09,95.78,60.05,17.88,5,Yes,Personal,High,At Risk,78.44
+STU10486,Alangilan Senior High School,9,82.6,51.21,74.66,90.32,5.84,5,Yes,Shared,Moderate,On Track,62.94
+STU10487,Pallocan West National High School,9,82.68,97.07,78.94,79.97,13.52,1,No,Personal,Low,On Track,88.0
+STU10488,Balagtas Learning Center,12,85.39,55.42,49.03,68.82,1.39,5,Yes,Unknown,High,At Risk,52.22
+STU10489,Kumintang Ibaba Integrated School,7,78.83,56.34,54.8,82.38,19.83,0,Yes,Unknown,High,At Risk,55.57
+STU10490,Batangas City Science Academy,11,92.54,57.33,50.55,69.94,5.96,5,Yes,Personal,High,At Risk,53.94
+STU10491,Batangas City Science Academy,12,96.96,99.06,87.06,75.18,13.63,5,No,Unknown,Moderate,On Track,93.06
+STU10492,Balagtas Learning Center,10,73.64,80.88,90.98,93.82,17.13,6,Yes,Shared,Moderate,On Track,85.93
+STU10493,Kumintang Ibaba Integrated School,9,90.78,80.51,55.26,85.07,4.05,5,Yes,Personal,Moderate,On Track,67.89
+STU10494,Alangilan Senior High School,7,88.73,99.33,57.06,89.31,17.11,2,Yes,Personal,Low,On Track,78.19
+STU10495,Alangilan Senior High School,11,83.31,54.42,62.78,81.26,1.23,2,Yes,Personal,Moderate,On Track,58.6
+STU10496,Batangas City East Integrated School,9,71.6,98.73,77.51,99.61,9.4,4,Yes,Personal,Moderate,On Track,88.12
+STU10497,Alangilan Senior High School,7,92.83,60.2,79.2,65.86,9.97,3,Yes,Personal,Moderate,On Track,69.7
+STU10498,Batangas City Science Academy,9,98.62,81.15,82.77,66.8,8.11,2,Yes,Unknown,Moderate,On Track,81.96
+STU10499,Alangilan Senior High School,12,90.26,71.0,94.79,59.17,12.14,3,Yes,Personal,Low,On Track,82.9
+STU10500,Batangas City East Integrated School,8,97.13,69.2,61.23,79.93,18.38,4,Yes,Shared,Moderate,On Track,65.22
+STU10501,Kumintang Ibaba Integrated School,8,99.45,96.56,81.23,82.6,7.21,1,Yes,Shared,Low,On Track,88.9
+STU10502,Batangas City Science Academy,11,77.32,57.46,75.78,87.67,12.01,5,Yes,Shared,Moderate,On Track,66.62
+STU10503,Batangas City Science Academy,8,87.34,99.85,61.82,70.1,17.67,2,Yes,Personal,Moderate,On Track,80.83
+STU10504,Batangas City South National High School,12,81.59,68.96,94.91,55.55,15.69,2,Yes,Personal,Moderate,On Track,81.94
+STU10505,Pallocan West National High School,12,99.53,82.44,50.25,83.45,1.77,3,Yes,Personal,Moderate,On Track,66.34
+STU10506,Pallocan West National High School,12,68.28,98.4,84.16,99.94,18.91,0,Yes,Personal,Low,On Track,91.28
+STU10507,Batangas City South National High School,12,79.43,52.88,85.03,68.25,1.89,4,Yes,Personal,High,At Risk,68.96
+STU10508,Batangas City South National High School,8,95.64,96.14,95.34,63.28,12.19,5,Yes,Shared,Moderate,On Track,95.74
+STU10509,Batangas City South National High School,8,74.94,78.39,73.52,67.68,11.93,7,No,Personal,High,At Risk,75.96
+STU10510,Batangas City Science Academy,9,92.57,85.22,62.69,74.14,15.94,2,No,Personal,Moderate,On Track,73.96
+STU10511,Balagtas Learning Center,9,78.4,57.46,90.53,66.29,3.82,4,Yes,Personal,High,At Risk,74.0
+STU10512,Balagtas Learning Center,12,99.3,76.67,87.39,70.61,4.41,4,Yes,Personal,Moderate,On Track,82.03
+STU10513,Balagtas Learning Center,11,95.92,83.68,72.52,83.72,15.29,5,Yes,Shared,Low,On Track,78.1
+STU10514,Batangas City Science Academy,10,75.55,72.81,87.23,70.53,3.84,4,Yes,Personal,High,At Risk,80.02
+STU10515,Batangas City East Integrated School,12,91.96,57.75,59.73,72.82,9.92,6,Yes,Unknown,High,At Risk,58.74
+STU10516,Batangas City Science Academy,10,76.79,62.21,77.42,56.8,14.9,6,No,Shared,High,At Risk,69.82
+STU10517,Batangas City East Integrated School,9,86.22,92.72,92.59,96.31,13.37,0,No,Personal,Low,On Track,92.66
+STU10518,Pallocan West National High School,9,88.05,51.72,62.49,73.31,5.0,2,Yes,Personal,Moderate,On Track,57.1
+STU10519,Kumintang Ibaba Integrated School,10,94.04,85.44,71.6,69.77,6.78,5,Yes,Personal,Moderate,On Track,78.52
+STU10520,Alangilan Senior High School,7,65.86,99.97,97.31,58.89,19.41,4,Yes,Unknown,High,At Risk,98.64
+STU10521,Batangas City South National High School,11,72.71,50.37,88.9,83.54,9.52,3,Yes,Personal,Moderate,On Track,69.64
+STU10522,Batangas City South National High School,10,89.92,58.05,93.79,93.87,1.84,1,Yes,Personal,Moderate,On Track,75.92
+STU10523,Balagtas Learning Center,11,84.72,83.71,66.19,56.85,5.17,4,No,Personal,High,At Risk,74.95
+STU10524,Alangilan Senior High School,10,82.35,53.0,99.81,61.54,7.51,5,No,Personal,High,At Risk,76.4
+STU10525,Alangilan Senior High School,11,66.93,79.49,53.39,61.59,19.99,0,Yes,Personal,Moderate,On Track,66.44
+STU10526,Batangas City Science Academy,12,77.19,84.2,73.53,82.1,6.75,4,Yes,Personal,Moderate,On Track,78.87
+STU10527,Batangas City South National High School,10,95.28,79.41,71.36,96.46,1.5,7,Yes,Personal,Moderate,On Track,75.38
+STU10528,Batangas City Science Academy,9,66.08,68.26,88.91,74.7,10.75,4,Yes,Shared,High,At Risk,78.59
+STU10529,Batangas City Science Academy,7,78.88,84.86,94.97,70.47,2.59,7,Yes,Personal,High,At Risk,89.92
+STU10530,Kumintang Ibaba Integrated School,11,98.08,79.71,85.21,89.46,6.21,2,Yes,Personal,Low,On Track,82.46
+STU10531,Batangas City South National High School,12,66.78,60.38,79.47,88.42,19.86,0,Yes,Shared,Moderate,On Track,69.92
+STU10532,Batangas City South National High School,11,91.24,78.16,68.51,66.1,14.39,5,Yes,Unknown,Moderate,On Track,73.34
+STU10533,Batangas City South National High School,12,74.02,94.1,73.07,62.24,1.96,1,Yes,Personal,Moderate,On Track,83.58
+STU10534,Kumintang Ibaba Integrated School,12,95.33,83.34,73.01,71.1,9.53,0,Yes,Unknown,Moderate,On Track,78.18
+STU10535,Batangas City South National High School,11,91.11,73.59,46.12,89.9,4.26,1,Yes,Personal,Moderate,On Track,59.86
+STU10536,Pallocan West National High School,10,96.0,66.08,72.67,86.28,3.34,7,No,Shared,High,At Risk,69.38
+STU10537,Batangas City East Integrated School,7,72.56,54.29,92.08,84.96,12.15,6,Yes,Personal,Moderate,On Track,73.18
+STU10538,Pallocan West National High School,7,83.6,62.23,84.01,92.32,10.61,2,Yes,Shared,Low,On Track,73.12
+STU10539,Batangas City East Integrated School,8,92.27,50.56,88.76,67.47,15.11,4,Yes,Personal,Moderate,On Track,69.66
+STU10540,Kumintang Ibaba Integrated School,9,73.6,99.33,66.48,70.29,17.95,2,Yes,Unknown,High,At Risk,82.9
+STU10541,Batangas City East Integrated School,11,73.08,61.12,74.09,56.91,5.69,1,Yes,Unknown,High,At Risk,67.6
+STU10542,Batangas City South National High School,9,65.95,90.74,46.84,94.09,18.54,7,Yes,Personal,Moderate,On Track,68.79
+STU10543,Batangas City South National High School,7,98.55,58.43,66.06,81.21,10.84,6,Yes,Personal,Moderate,On Track,62.24
+STU10544,Balagtas Learning Center,8,89.85,64.18,71.09,68.42,5.92,2,No,Personal,Moderate,On Track,67.64
+STU10545,Batangas City East Integrated School,12,87.24,70.91,59.04,58.12,17.07,2,Yes,Personal,Moderate,On Track,64.97
+STU10546,Pallocan West National High School,12,91.04,66.22,46.72,87.55,1.68,6,Yes,Shared,High,At Risk,56.47
+STU10547,Kumintang Ibaba Integrated School,9,83.61,89.92,82.97,88.69,11.63,3,Yes,Shared,Low,On Track,86.44
+STU10548,Pallocan West National High School,11,81.66,97.88,68.93,84.98,14.71,3,Yes,Personal,Low,On Track,83.4
+STU10549,Kumintang Ibaba Integrated School,11,80.73,93.76,67.86,64.17,6.32,3,Yes,Personal,Moderate,On Track,80.81
+STU10550,Balagtas Learning Center,12,87.42,57.68,58.75,96.09,17.41,3,No,Unknown,High,At Risk,58.22
+STU10551,Alangilan Senior High School,12,72.05,88.83,74.58,88.89,5.57,4,No,Personal,Moderate,On Track,81.7
+STU10552,Balagtas Learning Center,10,96.08,57.4,69.09,84.6,16.96,0,Yes,Personal,Low,On Track,63.24
+STU10553,Alangilan Senior High School,9,93.41,95.67,71.07,84.29,2.49,3,Yes,Personal,Low,On Track,83.37
+STU10554,Batangas City Science Academy,10,77.23,75.89,76.95,95.7,4.04,3,Yes,Personal,Moderate,On Track,76.42
+STU10555,Pallocan West National High School,8,85.25,66.82,45.35,96.77,8.24,2,Yes,Personal,Moderate,On Track,56.08
+STU10556,Balagtas Learning Center,9,69.94,57.85,94.92,81.8,17.23,2,Yes,Personal,Moderate,On Track,76.39
+STU10557,Batangas City Science Academy,10,99.03,50.59,48.91,73.75,3.75,3,Yes,Shared,High,At Risk,49.75
+STU10558,Balagtas Learning Center,10,96.6,62.4,69.8,71.37,17.63,2,No,Personal,Moderate,On Track,66.1
+STU10559,Balagtas Learning Center,10,97.27,95.7,56.41,91.86,5.36,7,Yes,Shared,Moderate,On Track,76.06
+STU10560,Pallocan West National High School,9,76.63,89.86,73.81,84.01,9.6,4,Yes,Shared,Moderate,On Track,81.84
+STU10561,Batangas City East Integrated School,9,70.92,98.49,60.41,58.48,7.7,4,No,Personal,High,At Risk,79.45
+STU10562,Pallocan West National High School,7,72.41,55.04,92.3,61.4,3.24,2,Yes,Personal,High,At Risk,73.67
+STU10563,Batangas City South National High School,10,68.15,79.61,66.8,95.51,18.94,7,Yes,Personal,Moderate,On Track,73.2
+STU10564,Batangas City Science Academy,10,69.2,62.86,80.13,94.8,9.33,0,Yes,Shared,Moderate,On Track,71.5
+STU10565,Batangas City South National High School,12,67.5,77.15,58.69,97.83,14.12,4,No,Personal,High,At Risk,67.92
+STU10566,Batangas City South National High School,10,99.64,66.02,46.07,74.25,11.93,1,Yes,Personal,Moderate,On Track,56.04
+STU10567,Batangas City South National High School,9,67.59,64.17,67.23,90.28,10.53,6,Yes,Shared,High,At Risk,65.7
+STU10568,Kumintang Ibaba Integrated School,7,69.64,78.69,74.51,92.27,12.71,3,Yes,Personal,Low,On Track,76.6
+STU10569,Pallocan West National High School,8,93.95,59.17,70.28,69.21,18.07,2,Yes,Shared,Moderate,On Track,64.72
+STU10570,Batangas City Science Academy,9,85.31,73.46,97.91,61.54,14.29,0,Yes,Personal,Low,On Track,85.68
+STU10571,Alangilan Senior High School,9,92.1,82.54,83.88,99.87,11.12,6,Yes,Shared,Low,On Track,83.21
+STU10572,Batangas City South National High School,9,87.08,56.41,99.76,56.36,13.26,3,Yes,Personal,Moderate,On Track,78.09
+STU10573,Batangas City East Integrated School,9,95.88,96.53,61.23,81.88,12.52,2,Yes,Shared,Low,On Track,78.88
+STU10574,Batangas City East Integrated School,11,87.35,75.29,88.4,84.26,9.23,6,Yes,Personal,Low,On Track,81.84
+STU10575,Alangilan Senior High School,7,83.27,90.98,75.56,85.68,12.87,0,Yes,Personal,Low,On Track,83.27
+STU10576,Batangas City Science Academy,8,89.95,82.7,78.65,66.5,9.43,3,Yes,Personal,Low,On Track,80.68
+STU10577,Pallocan West National High School,7,80.66,85.5,99.22,87.47,15.39,1,No,Shared,Low,On Track,92.36
+STU10578,Batangas City Science Academy,8,77.11,85.81,80.97,64.74,19.41,1,Yes,Personal,Moderate,On Track,83.39
+STU10579,Batangas City East Integrated School,11,81.37,93.75,94.43,92.31,19.24,0,Yes,Personal,Low,On Track,94.09
+STU10580,Batangas City East Integrated School,7,70.94,80.68,84.92,64.86,16.59,1,Yes,Shared,Moderate,On Track,82.8
+STU10581,Balagtas Learning Center,9,92.88,63.91,52.01,86.35,12.43,7,Yes,Personal,Moderate,On Track,57.96
+STU10582,Batangas City East Integrated School,7,74.12,54.98,83.47,90.25,15.24,3,Yes,Personal,Moderate,On Track,69.22
+STU10583,Batangas City East Integrated School,12,70.37,80.31,71.64,63.5,4.38,7,Yes,Shared,High,At Risk,75.97
+STU10584,Alangilan Senior High School,11,73.62,53.32,95.53,65.71,10.1,2,Yes,Shared,Moderate,On Track,74.42
+STU10585,Batangas City Science Academy,8,94.47,62.06,89.38,90.06,5.89,6,Yes,Shared,Moderate,On Track,75.72
+STU10586,Kumintang Ibaba Integrated School,8,76.56,53.04,50.73,58.87,1.07,0,No,Personal,High,At Risk,51.88
+STU10587,Batangas City East Integrated School,7,89.01,77.44,52.37,63.58,19.37,0,Yes,Personal,Moderate,On Track,64.9
+STU10588,Balagtas Learning Center,9,94.97,58.02,48.83,75.5,17.41,0,Yes,Shared,Moderate,On Track,53.42
+STU10589,Balagtas Learning Center,11,67.72,80.52,72.13,96.86,10.76,7,Yes,Personal,Moderate,On Track,76.32
+STU10590,Balagtas Learning Center,10,91.78,89.54,49.44,80.28,5.83,5,Yes,Shared,Moderate,On Track,69.49
+STU10591,Batangas City Science Academy,12,75.77,91.09,84.8,72.45,14.17,5,Yes,Personal,Moderate,On Track,87.94
+STU10592,Batangas City South National High School,9,72.58,65.48,75.38,99.03,9.26,7,Yes,Unknown,High,At Risk,70.43
+STU10593,Batangas City Science Academy,8,89.11,77.45,90.97,75.87,16.26,2,Yes,Shared,Low,On Track,84.21
+STU10594,Alangilan Senior High School,9,96.84,78.15,60.39,74.52,19.99,5,Yes,Personal,Moderate,On Track,69.27
+STU10595,Balagtas Learning Center,8,75.33,73.64,73.55,73.52,7.63,4,Yes,Personal,Moderate,On Track,73.6
+STU10596,Kumintang Ibaba Integrated School,12,84.91,82.76,51.46,69.05,5.64,4,Yes,Personal,Moderate,On Track,67.11
+STU10597,Balagtas Learning Center,8,75.14,60.5,93.65,69.66,6.08,5,Yes,Personal,High,At Risk,77.08
+STU10598,Kumintang Ibaba Integrated School,9,84.4,98.96,54.63,85.95,2.77,3,No,Shared,Moderate,On Track,76.8
+STU10599,Kumintang Ibaba Integrated School,10,86.77,54.9,50.63,56.84,8.49,0,Yes,Personal,Moderate,On Track,52.76
+STU10600,Kumintang Ibaba Integrated School,7,86.36,91.46,56.28,85.68,1.33,0,Yes,Personal,Moderate,On Track,73.87
+STU10601,Balagtas Learning Center,9,86.82,79.7,89.34,64.05,3.17,4,Yes,Personal,Moderate,On Track,84.52
+STU10602,Balagtas Learning Center,9,69.73,62.24,50.82,72.29,6.16,4,Yes,Shared,High,At Risk,56.53
+STU10603,Batangas City East Integrated School,8,89.27,87.28,78.79,61.59,4.04,5,No,Personal,High,At Risk,83.04
+STU10604,Balagtas Learning Center,7,88.62,54.22,86.04,79.87,14.91,4,No,Personal,Moderate,On Track,70.13
+STU10605,Pallocan West National High School,7,88.89,88.72,86.31,87.82,3.01,1,No,Unknown,Moderate,On Track,87.52
+STU10606,Alangilan Senior High School,7,67.59,79.5,55.45,70.96,17.45,2,Yes,Personal,Moderate,On Track,67.47
+STU10607,Pallocan West National High School,9,80.64,55.54,48.39,62.35,5.2,3,Yes,Personal,Moderate,On Track,51.96
+STU10608,Batangas City Science Academy,7,79.32,53.98,69.68,65.19,3.06,7,No,Unknown,High,At Risk,61.83
+STU10609,Batangas City Science Academy,12,68.03,87.54,56.14,91.82,1.19,4,Yes,Personal,High,At Risk,71.84
+STU10610,Balagtas Learning Center,8,72.78,64.65,83.46,67.04,14.59,5,Yes,Unknown,High,At Risk,74.06
+STU10611,Pallocan West National High School,10,80.43,94.47,64.62,89.86,5.88,5,Yes,Shared,Moderate,On Track,79.54
+STU10612,Balagtas Learning Center,11,91.0,88.1,69.71,69.9,10.68,2,Yes,Shared,Low,On Track,78.9
+STU10613,Alangilan Senior High School,9,73.3,84.91,51.24,63.49,3.12,7,Yes,Personal,High,At Risk,68.08
+STU10614,Kumintang Ibaba Integrated School,12,94.04,63.93,76.22,87.73,19.72,5,Yes,Personal,Moderate,On Track,70.08
+STU10615,Kumintang Ibaba Integrated School,7,84.1,85.45,55.2,76.08,3.38,6,No,Personal,High,At Risk,70.32
+STU10616,Batangas City South National High School,8,91.61,97.41,82.34,56.41,8.83,5,No,Personal,Moderate,On Track,89.88
+STU10617,Batangas City South National High School,8,81.54,54.58,48.91,98.2,17.18,4,No,Personal,High,At Risk,51.74
+STU10618,Batangas City East Integrated School,7,82.47,66.31,98.67,61.65,5.65,0,Yes,Personal,Moderate,On Track,82.49
+STU10619,Batangas City East Integrated School,8,86.69,61.73,82.65,70.9,6.07,4,Yes,Shared,Moderate,On Track,72.19
+STU10620,Pallocan West National High School,8,97.48,69.66,55.0,72.32,16.36,1,Yes,Personal,Moderate,On Track,62.33
+STU10621,Pallocan West National High School,11,82.21,87.12,45.78,77.02,6.19,4,No,Shared,Moderate,On Track,66.45
+STU10622,Batangas City South National High School,8,83.5,73.71,63.4,90.34,1.05,5,Yes,Unknown,High,At Risk,68.55
+STU10623,Alangilan Senior High School,12,86.07,78.54,53.4,55.27,9.13,4,No,Shared,High,At Risk,65.97
+STU10624,Kumintang Ibaba Integrated School,11,90.81,65.71,57.01,96.96,1.24,2,Yes,Shared,Moderate,On Track,61.36
+STU10625,Batangas City South National High School,12,67.51,57.06,93.0,84.07,18.29,0,Yes,Shared,Moderate,On Track,75.03
+STU10626,Alangilan Senior High School,7,83.05,63.35,78.18,97.78,13.19,5,Yes,Personal,Moderate,On Track,70.76
+STU10627,Alangilan Senior High School,12,81.86,92.98,54.71,91.78,12.08,5,Yes,Personal,Moderate,On Track,73.84
+STU10628,Pallocan West National High School,10,97.26,80.12,75.62,96.75,4.83,3,No,Unknown,Moderate,On Track,77.87
+STU10629,Alangilan Senior High School,12,82.27,68.9,59.07,82.05,14.3,5,Yes,Shared,Moderate,On Track,63.98
+STU10630,Balagtas Learning Center,9,81.39,89.5,98.69,71.08,13.87,6,Yes,Shared,Moderate,On Track,94.1
+STU10631,Alangilan Senior High School,12,98.68,53.22,46.8,74.93,2.15,4,Yes,Unknown,High,At Risk,50.01
+STU10632,Pallocan West National High School,10,80.77,62.69,85.28,84.61,17.74,0,No,Personal,Moderate,On Track,73.98
+STU10633,Alangilan Senior High School,7,71.33,61.51,87.51,74.21,12.01,6,Yes,Personal,High,At Risk,74.51
+STU10634,Batangas City South National High School,9,72.59,99.27,48.69,87.93,16.06,3,Yes,Shared,Moderate,On Track,73.98
+STU10635,Kumintang Ibaba Integrated School,7,68.33,85.3,54.45,59.13,6.0,5,Yes,Personal,High,At Risk,69.88
+STU10636,Batangas City South National High School,12,65.02,80.89,66.14,92.35,3.32,7,Yes,Personal,High,At Risk,73.52
+STU10637,Alangilan Senior High School,8,80.12,50.25,92.75,64.19,14.35,2,Yes,Shared,Moderate,On Track,71.5
+STU10638,Balagtas Learning Center,8,91.92,59.22,74.53,97.48,16.08,4,No,Personal,Moderate,On Track,66.88
+STU10639,Batangas City Science Academy,10,90.67,81.78,81.04,62.0,8.33,0,Yes,Personal,Low,On Track,81.41
+STU10640,Kumintang Ibaba Integrated School,9,66.13,68.99,88.07,60.81,1.45,7,Yes,Shared,High,At Risk,78.53
+STU10641,Batangas City Science Academy,7,84.95,96.21,90.55,91.53,16.55,0,Yes,Personal,Low,On Track,93.38
+STU10642,Balagtas Learning Center,11,70.4,88.24,71.2,91.84,4.92,4,Yes,Shared,Moderate,On Track,79.72
+STU10643,Pallocan West National High School,12,97.94,72.37,72.98,88.24,7.44,2,Yes,Personal,Low,On Track,72.68
+STU10644,Balagtas Learning Center,11,70.86,87.48,84.49,98.22,12.94,0,No,Shared,Moderate,On Track,85.98
+STU10645,Alangilan Senior High School,10,86.93,98.77,59.48,67.17,2.9,3,Yes,Personal,Moderate,On Track,79.12
+STU10646,Pallocan West National High School,9,76.42,73.05,92.0,92.2,2.37,7,Yes,Personal,Moderate,On Track,82.52
+STU10647,Pallocan West National High School,10,87.45,82.13,46.14,70.84,1.49,1,Yes,Personal,Moderate,On Track,64.13
+STU10648,Batangas City Science Academy,10,79.43,95.93,55.77,79.18,18.42,2,Yes,Personal,Moderate,On Track,75.85
+STU10649,Balagtas Learning Center,7,91.59,62.43,89.01,75.05,6.92,1,Yes,Personal,Low,On Track,75.72
+STU10650,Pallocan West National High School,7,73.07,94.33,63.71,55.26,13.55,0,No,Shared,High,At Risk,79.02
+STU10651,Kumintang Ibaba Integrated School,8,96.7,54.88,53.24,80.85,19.8,1,Yes,Shared,Moderate,On Track,54.06
+STU10652,Batangas City South National High School,9,82.51,82.42,55.27,88.64,13.72,4,Yes,Personal,Moderate,On Track,68.84
+STU10653,Balagtas Learning Center,7,91.46,89.14,74.19,62.85,10.98,6,No,Shared,Moderate,On Track,81.66
+STU10654,Pallocan West National High School,7,94.74,80.73,91.54,96.92,10.9,5,Yes,Shared,Low,On Track,86.14
+STU10655,Pallocan West National High School,12,99.96,74.78,48.89,78.87,8.16,6,Yes,Shared,Moderate,On Track,61.84
+STU10656,Balagtas Learning Center,9,72.84,80.87,46.68,63.02,12.4,5,No,Personal,High,At Risk,63.78
+STU10657,Kumintang Ibaba Integrated School,10,75.04,57.58,70.58,84.07,19.22,3,No,Personal,Moderate,On Track,64.08
+STU10658,Batangas City East Integrated School,10,73.77,60.78,97.59,63.64,15.97,7,Yes,Unknown,High,At Risk,79.18
+STU10659,Alangilan Senior High School,11,74.2,63.49,60.35,57.86,9.06,1,Yes,Personal,High,At Risk,61.92
+STU10660,Batangas City South National High School,11,85.39,79.89,97.75,85.84,7.32,5,No,Personal,Moderate,On Track,88.82
+STU10661,Balagtas Learning Center,8,99.77,72.1,93.82,59.98,17.79,0,Yes,Shared,Low,On Track,82.96
+STU10662,Batangas City East Integrated School,12,99.66,62.22,60.57,59.78,3.58,6,Yes,Personal,High,At Risk,61.4
+STU10663,Batangas City South National High School,9,83.44,94.14,89.93,88.3,17.14,0,No,Shared,Low,On Track,92.04
+STU10664,Kumintang Ibaba Integrated School,12,87.37,68.7,82.72,57.48,5.85,1,Yes,Personal,Moderate,On Track,75.71
+STU10665,Kumintang Ibaba Integrated School,9,95.1,72.3,73.15,91.44,14.6,3,Yes,Shared,Low,On Track,72.72
+STU10666,Pallocan West National High School,7,97.65,70.49,68.26,90.83,16.32,5,Yes,Unknown,Moderate,On Track,69.38
+STU10667,Batangas City Science Academy,11,72.14,59.1,89.85,61.36,10.06,0,Yes,Unknown,High,At Risk,74.47
+STU10668,Batangas City Science Academy,7,83.5,86.58,88.62,78.33,4.65,2,Yes,Unknown,Moderate,On Track,87.6
+STU10669,Batangas City East Integrated School,11,94.15,72.42,86.63,59.35,17.05,2,Yes,Shared,Low,On Track,79.53
+STU10670,Batangas City Science Academy,7,75.61,50.81,99.9,83.47,7.98,5,Yes,Personal,Moderate,On Track,75.36
+STU10671,Kumintang Ibaba Integrated School,8,80.39,98.2,71.32,57.83,7.09,7,Yes,Unknown,Moderate,On Track,84.76
+STU10672,Kumintang Ibaba Integrated School,10,99.5,90.79,89.38,97.5,10.69,4,Yes,Unknown,Moderate,On Track,90.08
+STU10673,Batangas City East Integrated School,12,99.48,86.18,92.44,64.35,9.27,4,Yes,Personal,Moderate,On Track,89.31
+STU10674,Kumintang Ibaba Integrated School,9,96.71,93.45,56.64,85.73,13.98,2,Yes,Personal,Low,On Track,75.04
+STU10675,Balagtas Learning Center,7,92.95,95.34,47.31,60.77,3.61,6,Yes,Personal,High,At Risk,71.32
+STU10676,Kumintang Ibaba Integrated School,8,74.42,66.87,67.26,64.43,9.28,0,Yes,Personal,High,At Risk,67.06
+STU10677,Batangas City East Integrated School,12,76.23,80.55,92.12,75.29,17.94,1,Yes,Shared,Low,On Track,86.34
+STU10678,Pallocan West National High School,11,84.15,80.44,60.9,80.79,1.69,1,Yes,Personal,Moderate,On Track,70.67
+STU10679,Batangas City Science Academy,7,84.63,63.36,83.5,99.95,9.69,2,Yes,Personal,Low,On Track,73.43
+STU10680,Balagtas Learning Center,9,82.69,61.1,45.4,56.17,13.55,3,Yes,Personal,Moderate,On Track,53.25
+STU10681,Batangas City East Integrated School,8,87.28,55.7,64.55,55.01,17.87,7,Yes,Personal,High,At Risk,60.12
+STU10682,Batangas City Science Academy,8,79.29,82.97,78.85,70.77,12.28,5,No,Unknown,High,At Risk,80.91
+STU10683,Batangas City Science Academy,12,91.22,89.05,52.14,71.48,16.67,3,Yes,Personal,Moderate,On Track,70.6
+STU10684,Batangas City South National High School,10,76.67,88.05,94.31,94.77,5.23,1,Yes,Personal,Low,On Track,91.18
+STU10685,Balagtas Learning Center,8,76.57,65.81,53.6,96.07,7.7,5,No,Personal,High,At Risk,59.7
+STU10686,Alangilan Senior High School,10,69.45,60.26,95.04,94.62,18.9,2,No,Shared,Moderate,On Track,77.65
+STU10687,Kumintang Ibaba Integrated School,9,71.6,72.68,56.9,61.44,17.83,7,Yes,Shared,High,At Risk,64.79
+STU10688,Pallocan West National High School,7,94.77,77.34,99.69,73.54,11.6,3,Yes,Personal,Low,On Track,88.52
+STU10689,Balagtas Learning Center,9,80.62,95.95,78.26,88.56,10.03,4,Yes,Personal,Low,On Track,87.1
+STU10690,Batangas City Science Academy,8,72.98,93.74,49.64,69.07,9.57,7,Yes,Personal,High,At Risk,71.69
+STU10691,Balagtas Learning Center,8,91.58,95.8,48.59,84.85,2.12,2,No,Personal,Moderate,On Track,72.19
+STU10692,Batangas City Science Academy,12,84.39,92.51,49.12,65.67,17.96,3,Yes,Shared,Moderate,On Track,70.82
+STU10693,Batangas City Science Academy,11,65.74,98.23,77.44,69.55,16.54,4,No,Personal,High,At Risk,87.84
+STU10694,Batangas City East Integrated School,7,76.07,73.27,89.53,93.72,9.67,2,Yes,Personal,Low,On Track,81.4
+STU10695,Batangas City South National High School,12,71.2,52.37,67.16,66.27,6.31,0,Yes,Personal,High,At Risk,59.76
+STU10696,Balagtas Learning Center,10,87.96,54.18,69.47,98.39,7.52,2,Yes,Personal,Low,On Track,61.82
+STU10697,Kumintang Ibaba Integrated School,12,74.63,69.51,77.41,68.78,3.34,0,No,Personal,High,At Risk,73.46
+STU10698,Batangas City East Integrated School,11,67.27,62.88,74.32,56.06,14.71,5,Yes,Personal,High,At Risk,68.6
+STU10699,Batangas City East Integrated School,9,66.92,58.5,82.84,66.47,11.58,0,Yes,Personal,Moderate,On Track,70.67
+STU10700,Pallocan West National High School,10,85.36,97.66,70.95,62.7,5.45,2,Yes,Personal,Low,On Track,84.3
+STU10701,Kumintang Ibaba Integrated School,10,65.76,59.77,84.26,77.81,12.84,7,Yes,Personal,Moderate,On Track,72.02
+STU10702,Batangas City South National High School,11,94.71,97.97,99.85,60.07,19.61,4,Yes,Unknown,Moderate,On Track,98.91
+STU10703,Batangas City South National High School,8,70.44,88.04,64.27,83.17,3.33,5,Yes,Personal,High,At Risk,76.16
+STU10704,Batangas City East Integrated School,8,86.23,82.05,45.67,94.37,9.71,5,Yes,Personal,Moderate,On Track,63.86
+STU10705,Pallocan West National High School,8,80.56,83.8,51.91,71.31,10.39,2,Yes,Personal,Moderate,On Track,67.85
+STU10706,Batangas City East Integrated School,8,80.5,66.57,75.44,62.58,4.17,5,Yes,Shared,High,At Risk,71.0
+STU10707,Kumintang Ibaba Integrated School,7,67.51,82.32,63.93,73.0,11.1,1,Yes,Unknown,High,At Risk,73.12
+STU10708,Pallocan West National High School,7,93.1,59.33,96.7,90.37,12.51,5,No,Shared,Moderate,On Track,78.02
+STU10709,Pallocan West National High School,12,96.26,96.89,79.51,81.62,3.99,5,No,Personal,Moderate,On Track,88.2
+STU10710,Kumintang Ibaba Integrated School,7,65.39,65.09,73.62,59.55,3.94,7,Yes,Shared,High,At Risk,69.36
+STU10711,Pallocan West National High School,12,71.25,62.76,88.89,79.17,17.27,7,Yes,Personal,Moderate,On Track,75.82
+STU10712,Balagtas Learning Center,7,96.64,85.56,59.22,76.06,6.92,0,Yes,Shared,Low,On Track,72.39
+STU10713,Balagtas Learning Center,11,84.23,82.82,90.09,69.72,12.98,2,No,Shared,Moderate,On Track,86.46
+STU10714,Batangas City Science Academy,8,70.25,72.56,45.17,59.96,12.91,4,Yes,Personal,High,At Risk,58.86
+STU10715,Balagtas Learning Center,10,72.1,81.62,79.08,99.15,16.94,2,Yes,Personal,Low,On Track,80.35
+STU10716,Pallocan West National High School,8,88.1,57.97,96.41,62.92,15.06,4,No,Personal,High,At Risk,77.19
+STU10717,Pallocan West National High School,9,90.37,83.67,88.33,63.67,16.97,6,Yes,Personal,Moderate,On Track,86.0
+STU10718,Batangas City South National High School,9,85.98,63.53,91.95,61.55,12.88,2,Yes,Shared,Moderate,On Track,77.74
+STU10719,Kumintang Ibaba Integrated School,10,98.36,63.64,66.83,80.66,9.54,7,Yes,Personal,Moderate,On Track,65.24
+STU10720,Batangas City East Integrated School,9,82.29,58.11,90.33,74.97,8.48,7,Yes,Shared,Moderate,On Track,74.22
+STU10721,Batangas City Science Academy,10,75.51,66.62,75.3,66.23,8.2,7,Yes,Unknown,High,At Risk,70.96
+STU10722,Balagtas Learning Center,11,81.7,66.56,79.02,74.32,8.95,0,No,Personal,Moderate,On Track,72.79
+STU10723,Batangas City East Integrated School,9,77.59,72.71,48.24,85.31,3.46,2,Yes,Personal,Moderate,On Track,60.47
+STU10724,Balagtas Learning Center,9,72.85,59.52,56.09,67.68,9.06,0,Yes,Personal,High,At Risk,57.81
+STU10725,Batangas City East Integrated School,7,66.61,59.65,75.3,96.19,8.4,0,No,Shared,Moderate,On Track,67.47
+STU10726,Balagtas Learning Center,9,77.33,77.09,48.23,68.79,1.66,0,No,Personal,High,At Risk,62.66
+STU10727,Batangas City East Integrated School,7,89.9,56.44,85.78,63.92,6.23,3,Yes,Personal,Moderate,On Track,71.11
+STU10728,Pallocan West National High School,8,65.65,84.44,91.2,97.96,15.29,0,Yes,Personal,Low,On Track,87.82
+STU10729,Kumintang Ibaba Integrated School,12,80.37,97.2,95.62,91.48,11.98,2,Yes,Unknown,Low,On Track,96.41
+STU10730,Balagtas Learning Center,7,87.54,71.34,50.6,70.44,16.32,7,Yes,Personal,Moderate,On Track,60.97
+STU10731,Alangilan Senior High School,9,86.36,95.06,96.68,92.86,11.31,7,Yes,Personal,Low,On Track,95.87
+STU10732,Batangas City Science Academy,12,92.18,54.92,48.72,78.35,17.23,7,Yes,Unknown,High,At Risk,51.82
+STU10733,Balagtas Learning Center,12,93.37,52.15,71.07,70.6,16.13,0,No,Personal,Moderate,On Track,61.61
+STU10734,Batangas City South National High School,7,89.91,86.07,91.21,92.78,2.87,5,Yes,Personal,Moderate,On Track,88.64
+STU10735,Kumintang Ibaba Integrated School,7,68.6,88.05,48.87,88.85,19.56,5,Yes,Personal,Moderate,On Track,68.46
+STU10736,Balagtas Learning Center,9,81.63,92.15,46.0,68.4,1.28,1,Yes,Personal,Moderate,On Track,69.08
+STU10737,Alangilan Senior High School,10,86.12,52.84,46.37,82.3,12.34,7,No,Personal,High,At Risk,49.6
+STU10738,Balagtas Learning Center,12,73.59,88.85,73.12,71.62,16.06,3,Yes,Personal,Moderate,On Track,80.98
+STU10739,Batangas City Science Academy,8,66.49,68.83,89.64,55.05,7.31,7,Yes,Shared,High,At Risk,79.24
+STU10740,Balagtas Learning Center,7,72.83,65.17,52.01,98.28,12.37,0,Yes,Personal,Moderate,On Track,58.59
+STU10741,Balagtas Learning Center,8,80.92,58.65,51.85,79.73,7.88,5,Yes,Personal,Moderate,On Track,55.25
+STU10742,Kumintang Ibaba Integrated School,12,79.49,99.8,76.27,81.93,2.15,1,Yes,Personal,Moderate,On Track,88.04
+STU10743,Batangas City South National High School,7,71.18,53.18,57.89,82.0,1.16,7,No,Shared,High,At Risk,55.54
+STU10744,Balagtas Learning Center,9,93.85,91.35,85.16,79.78,2.8,4,Yes,Shared,Moderate,On Track,88.26
+STU10745,Alangilan Senior High School,7,97.4,81.97,97.23,68.05,2.87,0,Yes,Shared,Moderate,On Track,89.6
+STU10746,Pallocan West National High School,7,72.05,86.75,87.13,98.72,12.61,1,Yes,Shared,Low,On Track,86.94
+STU10747,Alangilan Senior High School,12,97.54,85.59,93.24,82.98,10.99,2,Yes,Shared,Low,On Track,89.42
+STU10748,Alangilan Senior High School,7,65.63,92.92,73.58,85.19,9.65,0,Yes,Shared,Low,On Track,83.25
+STU10749,Batangas City South National High School,8,97.37,59.19,90.78,75.47,14.15,0,Yes,Personal,Low,On Track,74.98
+STU10750,Batangas City Science Academy,12,98.32,50.04,55.06,67.95,1.32,7,Yes,Unknown,High,At Risk,52.55
+STU10751,Batangas City South National High School,10,65.42,79.93,48.76,57.9,6.15,7,Yes,Shared,High,At Risk,64.34
+STU10752,Batangas City East Integrated School,7,91.71,67.69,81.08,70.76,15.77,4,Yes,Personal,Moderate,On Track,74.38
+STU10753,Batangas City Science Academy,9,98.96,56.19,47.86,62.92,18.29,7,Yes,Personal,High,At Risk,52.02
+STU10754,Pallocan West National High School,12,96.71,59.31,94.09,84.79,9.33,5,Yes,Personal,Moderate,On Track,76.7
+STU10755,Pallocan West National High School,9,98.97,66.59,83.04,94.56,2.55,0,Yes,Personal,Moderate,On Track,74.82
+STU10756,Balagtas Learning Center,10,84.26,53.51,97.37,68.62,16.18,5,Yes,Shared,Moderate,On Track,75.44
+STU10757,Alangilan Senior High School,10,67.74,52.85,62.26,69.98,17.82,0,Yes,Personal,High,At Risk,57.56
+STU10758,Batangas City East Integrated School,10,94.74,95.8,71.74,85.17,8.86,6,Yes,Personal,Low,On Track,83.77
+STU10759,Balagtas Learning Center,8,86.48,65.61,85.79,61.72,5.62,2,No,Personal,Moderate,On Track,75.7
+STU10760,Batangas City South National High School,12,86.52,99.11,58.35,96.82,1.84,1,Yes,Shared,Moderate,On Track,78.73
+STU10761,Pallocan West National High School,12,79.6,98.22,74.8,71.37,12.23,2,Yes,Personal,Moderate,On Track,86.51
+STU10762,Batangas City Science Academy,7,85.01,57.13,81.27,59.55,18.29,5,No,Shared,High,At Risk,69.2
+STU10763,Batangas City Science Academy,11,70.38,85.75,98.83,62.86,13.88,6,Yes,Personal,Moderate,On Track,92.29
+STU10764,Alangilan Senior High School,11,90.89,80.04,85.96,96.97,7.03,4,Yes,Personal,Low,On Track,83.0
+STU10765,Balagtas Learning Center,11,67.63,84.53,51.5,66.12,13.21,1,Yes,Personal,Moderate,On Track,68.02
+STU10766,Kumintang Ibaba Integrated School,9,90.54,54.81,71.14,84.8,16.81,7,No,Personal,Moderate,On Track,62.98
+STU10767,Pallocan West National High School,9,94.71,59.43,77.38,62.03,10.04,6,Yes,Shared,Moderate,On Track,68.4
+STU10768,Batangas City East Integrated School,12,81.54,53.83,53.06,63.73,16.58,3,Yes,Shared,Moderate,On Track,53.44
+STU10769,Alangilan Senior High School,7,82.84,80.21,68.76,94.57,8.45,4,Yes,Personal,Low,On Track,74.48
+STU10770,Kumintang Ibaba Integrated School,11,75.93,99.33,60.62,61.66,7.62,7,Yes,Personal,High,At Risk,79.97
+STU10771,Batangas City Science Academy,12,98.93,83.6,51.54,55.84,12.08,3,No,Shared,Moderate,On Track,67.57
+STU10772,Batangas City East Integrated School,11,90.66,85.54,73.16,77.56,9.83,0,Yes,Shared,Low,On Track,79.35
+STU10773,Balagtas Learning Center,9,77.91,99.23,54.11,93.82,19.57,1,Yes,Personal,Moderate,On Track,76.67
+STU10774,Balagtas Learning Center,10,71.12,83.9,77.48,69.67,10.81,4,No,Shared,High,At Risk,80.69
+STU10775,Batangas City Science Academy,7,72.69,52.01,54.33,60.77,8.32,7,Yes,Personal,High,At Risk,53.17
+STU10776,Alangilan Senior High School,12,81.24,93.35,84.8,99.2,8.5,5,Yes,Personal,Low,On Track,89.07
+STU10777,Batangas City East Integrated School,9,97.99,68.23,55.74,85.45,11.41,4,Yes,Shared,Moderate,On Track,61.98
+STU10778,Batangas City South National High School,7,90.7,50.22,94.3,93.28,7.74,2,Yes,Shared,Low,On Track,72.26
+STU10779,Balagtas Learning Center,11,72.53,75.36,46.44,88.85,14.74,3,Yes,Shared,Moderate,On Track,60.9
+STU10780,Batangas City Science Academy,10,95.08,96.85,73.71,86.42,8.23,0,Yes,Personal,Low,On Track,85.28
+STU10781,Kumintang Ibaba Integrated School,10,78.24,62.87,62.61,72.31,8.3,2,Yes,Personal,High,At Risk,62.74
+STU10782,Batangas City East Integrated School,7,94.81,74.58,57.38,69.6,12.72,4,Yes,Shared,Moderate,On Track,65.98
+STU10783,Batangas City East Integrated School,11,73.46,58.69,70.94,87.26,2.16,7,Yes,Personal,High,At Risk,64.82
+STU10784,Pallocan West National High School,10,86.65,52.88,91.31,87.25,13.45,7,No,Personal,Moderate,On Track,72.1
+STU10785,Kumintang Ibaba Integrated School,11,97.43,54.03,95.34,97.78,10.59,6,Yes,Shared,Moderate,On Track,74.68
+STU10786,Batangas City East Integrated School,11,74.03,86.35,61.68,80.59,9.61,0,Yes,Personal,Moderate,On Track,74.02
+STU10787,Kumintang Ibaba Integrated School,8,89.25,93.2,53.48,68.26,14.67,6,Yes,Personal,Moderate,On Track,73.34
+STU10788,Pallocan West National High School,8,99.56,57.16,84.61,77.03,15.41,1,Yes,Personal,Low,On Track,70.88
+STU10789,Batangas City East Integrated School,12,70.27,64.42,77.01,82.62,17.08,4,Yes,Unknown,High,At Risk,70.72
+STU10790,Batangas City East Integrated School,10,68.09,59.75,56.06,74.2,8.12,7,Yes,Personal,High,At Risk,57.9
+STU10791,Pallocan West National High School,9,88.6,51.34,86.82,90.6,7.21,7,Yes,Personal,Moderate,On Track,69.08
+STU10792,Balagtas Learning Center,8,76.89,77.67,73.54,81.31,14.57,5,No,Personal,Moderate,On Track,75.6
+STU10793,Balagtas Learning Center,10,67.49,85.0,80.94,55.42,12.05,2,Yes,Personal,Moderate,On Track,82.97
+STU10794,Pallocan West National High School,11,81.64,82.39,64.76,80.64,13.0,4,Yes,Personal,Moderate,On Track,73.58
+STU10795,Alangilan Senior High School,7,91.38,69.4,69.15,83.51,11.55,5,Yes,Personal,Moderate,On Track,69.28
+STU10796,Batangas City Science Academy,10,74.98,77.75,54.92,96.19,15.68,4,Yes,Personal,Moderate,On Track,66.34
+STU10797,Pallocan West National High School,12,76.73,54.7,86.61,73.62,4.61,3,Yes,Personal,High,At Risk,70.66
+STU10798,Alangilan Senior High School,8,94.6,57.72,53.64,80.85,11.56,3,Yes,Personal,Moderate,On Track,55.68
+STU10799,Pallocan West National High School,8,83.2,96.59,87.81,76.37,4.0,4,Yes,Personal,Moderate,On Track,92.2
+STU10800,Batangas City East Integrated School,12,94.5,88.08,88.89,78.92,8.74,0,Yes,Personal,Low,On Track,88.48
+STU10801,Alangilan Senior High School,7,80.62,96.14,86.06,58.03,13.62,7,Yes,Personal,Moderate,On Track,91.1
+STU10802,Pallocan West National High School,9,98.35,95.83,46.07,95.38,10.37,0,Yes,Shared,Low,On Track,70.95
+STU10803,Batangas City Science Academy,9,87.78,82.47,60.02,95.97,8.21,7,No,Shared,Moderate,On Track,71.24
+STU10804,Balagtas Learning Center,11,69.06,96.41,70.76,79.66,17.81,0,Yes,Personal,Low,On Track,83.58
+STU10805,Balagtas Learning Center,7,95.98,70.84,77.75,80.04,15.68,4,Yes,Shared,Low,On Track,74.3
+STU10806,Pallocan West National High School,9,82.12,50.18,95.56,57.59,11.0,3,Yes,Shared,Moderate,On Track,72.87
+STU10807,Batangas City East Integrated School,7,69.96,53.13,65.66,81.91,19.05,4,Yes,Personal,High,At Risk,59.4
+STU10808,Alangilan Senior High School,11,70.34,55.47,93.13,74.31,9.06,3,Yes,Personal,Moderate,On Track,74.3
+STU10809,Batangas City Science Academy,10,89.06,54.77,53.99,86.91,15.97,7,Yes,Shared,Moderate,On Track,54.38
+STU10810,Batangas City East Integrated School,9,66.66,67.59,65.42,57.12,4.19,0,Yes,Personal,High,At Risk,66.5
+STU10811,Batangas City Science Academy,9,75.03,85.06,47.88,86.99,6.43,7,Yes,Personal,Moderate,On Track,66.47
+STU10812,Kumintang Ibaba Integrated School,7,69.89,89.53,85.84,67.91,7.42,5,Yes,Personal,Moderate,On Track,87.68
+STU10813,Batangas City South National High School,12,80.44,79.51,53.29,84.33,3.01,6,Yes,Personal,Moderate,On Track,66.4
+STU10814,Balagtas Learning Center,10,79.5,57.32,59.14,83.22,10.53,1,Yes,Unknown,High,At Risk,58.23
+STU10815,Balagtas Learning Center,8,83.27,87.4,87.64,65.21,4.65,0,Yes,Personal,Moderate,On Track,87.52
+STU10816,Batangas City East Integrated School,9,74.79,67.74,74.41,74.82,13.05,3,Yes,Personal,Moderate,On Track,71.07
+STU10817,Batangas City East Integrated School,11,66.12,50.65,45.77,92.6,4.61,2,Yes,Personal,High,At Risk,48.21
+STU10818,Kumintang Ibaba Integrated School,11,86.5,64.03,45.12,82.25,3.35,6,Yes,Personal,High,At Risk,54.58
+STU10819,Batangas City Science Academy,9,78.08,66.53,73.09,58.09,19.41,7,Yes,Shared,High,At Risk,69.81
+STU10820,Batangas City East Integrated School,8,87.8,63.71,61.77,74.93,13.51,3,No,Shared,High,At Risk,62.74
+STU10821,Kumintang Ibaba Integrated School,10,68.8,90.59,54.92,69.03,18.79,6,Yes,Unknown,High,At Risk,72.76
+STU10822,Batangas City East Integrated School,10,65.48,88.0,78.75,83.87,10.31,0,Yes,Personal,Low,On Track,83.38
+STU10823,Kumintang Ibaba Integrated School,10,73.69,84.78,57.56,82.66,1.63,5,Yes,Personal,High,At Risk,71.17
+STU10824,Kumintang Ibaba Integrated School,7,80.98,56.95,77.57,55.47,11.91,0,Yes,Personal,Moderate,On Track,67.26
+STU10825,Batangas City East Integrated School,9,78.79,90.39,65.86,82.35,11.61,5,Yes,Personal,Moderate,On Track,78.12
+STU10826,Kumintang Ibaba Integrated School,10,93.36,83.86,55.27,88.07,1.28,3,Yes,Unknown,Moderate,On Track,69.56
+STU10827,Batangas City Science Academy,12,78.22,59.74,52.6,89.59,17.36,3,No,Personal,High,At Risk,56.17
+STU10828,Batangas City Science Academy,10,83.57,82.4,58.03,57.65,12.78,2,Yes,Personal,Moderate,On Track,70.22
+STU10829,Batangas City East Integrated School,9,85.77,74.18,46.64,68.66,15.15,3,No,Personal,Moderate,On Track,60.41
+STU10830,Batangas City South National High School,10,65.76,71.97,61.95,73.96,10.38,6,Yes,Shared,High,At Risk,66.96
+STU10831,Batangas City South National High School,8,83.03,55.61,94.61,63.09,12.75,6,Yes,Personal,Moderate,On Track,75.11
+STU10832,Pallocan West National High School,7,77.07,75.92,90.72,73.93,5.89,2,Yes,Shared,Moderate,On Track,83.32
+STU10833,Batangas City South National High School,11,79.74,55.0,65.46,58.2,19.5,2,Yes,Shared,High,At Risk,60.23
+STU10834,Balagtas Learning Center,12,68.51,58.21,76.67,60.09,8.61,4,Yes,Shared,High,At Risk,67.44
+STU10835,Balagtas Learning Center,12,92.4,56.63,76.2,85.09,4.08,5,Yes,Personal,Moderate,On Track,66.42
+STU10836,Balagtas Learning Center,10,97.98,97.71,90.58,66.82,2.06,1,Yes,Personal,Moderate,On Track,94.14
+STU10837,Batangas City South National High School,7,65.78,64.24,58.0,87.01,13.09,5,Yes,Personal,High,At Risk,61.12
+STU10838,Batangas City East Integrated School,12,86.05,67.76,61.3,57.16,19.68,7,Yes,Shared,High,At Risk,64.53
+STU10839,Batangas City Science Academy,9,91.73,66.1,61.6,80.32,18.02,6,Yes,Unknown,High,At Risk,63.85
+STU10840,Alangilan Senior High School,8,74.97,94.91,47.25,72.62,14.34,4,Yes,Personal,High,At Risk,71.08
+STU10841,Kumintang Ibaba Integrated School,12,92.56,78.15,62.31,90.86,19.82,2,No,Personal,Moderate,On Track,70.23
+STU10842,Batangas City Science Academy,11,87.13,95.96,93.29,90.28,14.73,2,Yes,Personal,Low,On Track,94.62
+STU10843,Batangas City East Integrated School,11,97.52,65.0,95.16,71.9,7.45,5,Yes,Shared,Moderate,On Track,80.08
+STU10844,Batangas City East Integrated School,8,99.34,55.74,51.03,83.02,12.42,3,Yes,Personal,Moderate,On Track,53.39
+STU10845,Batangas City East Integrated School,12,66.48,77.81,70.19,65.24,2.52,0,Yes,Personal,Moderate,On Track,74.0
+STU10846,Batangas City South National High School,9,80.57,67.28,65.97,81.12,5.21,5,Yes,Shared,Moderate,On Track,66.62
+STU10847,Batangas City East Integrated School,10,84.14,90.1,71.91,58.66,8.93,1,Yes,Personal,Low,On Track,81.0
+STU10848,Balagtas Learning Center,11,70.14,93.97,75.51,74.56,4.83,7,Yes,Personal,High,At Risk,84.74
+STU10849,Kumintang Ibaba Integrated School,10,76.77,73.63,46.11,63.22,19.12,3,Yes,Personal,Moderate,On Track,59.87
+STU10850,Batangas City Science Academy,8,99.57,98.57,91.32,94.75,19.92,2,Yes,Personal,Low,On Track,94.94
+STU10851,Balagtas Learning Center,8,65.57,77.65,98.55,75.02,8.05,0,No,Shared,Moderate,On Track,88.1
+STU10852,Batangas City Science Academy,9,80.84,63.55,80.94,81.58,14.48,1,No,Personal,Moderate,On Track,72.24
+STU10853,Batangas City South National High School,12,94.49,74.45,81.32,71.22,8.75,7,Yes,Personal,Moderate,On Track,77.88
+STU10854,Alangilan Senior High School,11,76.34,51.87,74.04,67.99,3.65,4,Yes,Personal,High,At Risk,62.96
+STU10855,Balagtas Learning Center,9,81.79,90.2,63.39,64.13,7.4,7,Yes,Personal,Moderate,On Track,76.8
+STU10856,Batangas City South National High School,11,99.23,55.07,53.19,96.03,5.43,7,Yes,Shared,Moderate,On Track,54.13
+STU10857,Batangas City East Integrated School,11,81.62,65.44,77.12,90.98,7.23,0,Yes,Personal,Low,On Track,71.28
+STU10858,Kumintang Ibaba Integrated School,9,69.58,78.27,47.47,61.0,5.09,3,Yes,Personal,Moderate,On Track,62.87
+STU10859,Balagtas Learning Center,9,66.81,52.15,90.35,88.6,3.13,6,Yes,Personal,High,At Risk,71.25
+STU10860,Batangas City Science Academy,12,98.09,53.97,68.15,73.83,5.13,3,Yes,Personal,Moderate,On Track,61.06
+STU10861,Batangas City Science Academy,10,74.3,84.81,67.81,55.69,18.21,4,Yes,Personal,High,At Risk,76.31
+STU10862,Batangas City East Integrated School,7,82.64,53.59,62.99,78.78,2.62,4,No,Personal,High,At Risk,58.29
+STU10863,Balagtas Learning Center,11,68.17,73.85,98.31,60.85,7.17,5,No,Unknown,High,At Risk,86.08
+STU10864,Balagtas Learning Center,10,79.83,66.93,54.62,64.45,11.04,7,Yes,Personal,High,At Risk,60.78
+STU10865,Kumintang Ibaba Integrated School,10,97.55,61.4,53.32,86.32,7.74,7,Yes,Personal,Moderate,On Track,57.36
+STU10866,Balagtas Learning Center,11,82.58,59.44,54.1,66.57,10.83,5,Yes,Personal,High,At Risk,56.77
+STU10867,Balagtas Learning Center,12,98.99,88.17,81.22,95.13,1.82,4,Yes,Shared,Moderate,On Track,84.7
+STU10868,Pallocan West National High School,8,74.06,97.58,99.55,84.57,13.32,2,Yes,Personal,Low,On Track,98.56
+STU10869,Batangas City East Integrated School,9,82.66,57.01,57.95,92.45,11.71,0,No,Unknown,High,At Risk,57.48
+STU10870,Pallocan West National High School,8,95.08,97.98,94.81,82.68,13.94,5,Yes,Personal,Low,On Track,96.4
+STU10871,Batangas City South National High School,10,80.69,79.74,60.32,94.1,11.78,0,Yes,Shared,Low,On Track,70.03
+STU10872,Batangas City East Integrated School,9,74.78,82.08,80.63,71.28,9.32,5,No,Shared,High,At Risk,81.35
+STU10873,Batangas City East Integrated School,9,94.94,85.5,47.23,79.71,7.65,3,Yes,Personal,Low,On Track,66.36
+STU10874,Kumintang Ibaba Integrated School,11,78.65,85.21,72.26,78.22,5.3,6,Yes,Personal,Moderate,On Track,78.74
+STU10875,Pallocan West National High School,9,83.58,90.99,81.0,95.67,10.5,7,Yes,Personal,Low,On Track,86.0
+STU10876,Pallocan West National High School,9,99.18,74.17,74.5,62.42,1.49,4,Yes,Shared,Moderate,On Track,74.34
+STU10877,Balagtas Learning Center,9,71.53,76.67,58.08,81.01,7.24,4,Yes,Shared,Moderate,On Track,67.38
+STU10878,Pallocan West National High School,8,75.55,66.19,90.57,88.95,13.88,3,Yes,Personal,Moderate,On Track,78.38
+STU10879,Kumintang Ibaba Integrated School,7,66.09,55.26,98.36,71.65,3.07,2,Yes,Personal,High,At Risk,76.81
+STU10880,Batangas City East Integrated School,11,78.71,83.23,70.26,94.04,2.19,0,Yes,Personal,Moderate,On Track,76.74
+STU10881,Balagtas Learning Center,7,72.01,51.68,79.98,71.79,13.39,0,Yes,Personal,Moderate,On Track,65.83
+STU10882,Pallocan West National High School,8,88.8,63.78,88.47,62.8,8.56,5,Yes,Shared,Moderate,On Track,76.12
+STU10883,Batangas City South National High School,11,71.35,54.71,58.28,81.28,16.23,7,No,Personal,High,At Risk,56.5
+STU10884,Balagtas Learning Center,7,88.62,59.54,92.54,73.93,18.81,0,Yes,Personal,Moderate,On Track,76.04
+STU10885,Balagtas Learning Center,10,74.22,81.94,60.41,55.68,19.18,2,Yes,Shared,Moderate,On Track,71.18
+STU10886,Batangas City East Integrated School,11,77.43,81.42,87.67,58.14,9.09,4,Yes,Shared,Moderate,On Track,84.54
+STU10887,Batangas City South National High School,10,77.21,71.05,51.17,63.79,6.02,5,Yes,Shared,High,At Risk,61.11
+STU10888,Batangas City East Integrated School,8,90.09,54.51,60.86,89.62,12.56,5,Yes,Personal,Moderate,On Track,57.68
+STU10889,Batangas City South National High School,7,81.33,71.67,74.35,95.14,12.94,5,No,Unknown,Moderate,On Track,73.01
+STU10890,Batangas City East Integrated School,12,77.65,67.64,73.87,79.55,12.82,0,Yes,Personal,Moderate,On Track,70.76
+STU10891,Kumintang Ibaba Integrated School,8,94.84,86.02,91.77,59.75,7.11,2,Yes,Personal,Low,On Track,88.9
+STU10892,Pallocan West National High School,11,85.02,78.95,99.79,79.05,2.21,3,Yes,Personal,Low,On Track,89.37
+STU10893,Batangas City Science Academy,8,72.48,74.58,50.9,93.5,4.99,0,Yes,Shared,Moderate,On Track,62.74
+STU10894,Balagtas Learning Center,7,96.5,74.35,59.93,88.73,3.93,2,Yes,Personal,Moderate,On Track,67.14
+STU10895,Kumintang Ibaba Integrated School,11,76.99,98.31,64.67,68.1,3.35,3,Yes,Shared,High,At Risk,81.49
+STU10896,Pallocan West National High School,12,66.36,87.81,71.34,60.58,18.6,7,Yes,Shared,Moderate,On Track,79.58
+STU10897,Batangas City East Integrated School,12,82.31,74.85,72.17,95.53,1.26,2,Yes,Shared,Low,On Track,73.51
+STU10898,Batangas City East Integrated School,11,69.34,73.96,92.09,93.43,12.44,7,Yes,Shared,Moderate,On Track,83.02
+STU10899,Kumintang Ibaba Integrated School,8,73.35,51.32,87.38,57.42,19.0,5,Yes,Unknown,High,At Risk,69.35
+STU10900,Batangas City East Integrated School,12,91.15,97.13,46.04,92.07,7.84,5,Yes,Personal,Moderate,On Track,71.58
+STU10901,Batangas City East Integrated School,11,69.58,65.96,70.03,59.37,11.01,6,Yes,Personal,High,At Risk,68.0
+STU10902,Batangas City South National High School,8,93.24,62.8,78.99,57.85,14.22,6,Yes,Shared,Moderate,On Track,70.9
+STU10903,Batangas City Science Academy,7,97.79,99.97,70.32,89.14,7.03,1,Yes,Personal,Low,On Track,85.14
+STU10904,Pallocan West National High School,12,86.23,85.93,52.19,79.13,10.08,3,Yes,Personal,Low,On Track,69.06
+STU10905,Kumintang Ibaba Integrated School,8,89.86,52.37,66.86,73.65,16.52,4,Yes,Shared,High,At Risk,59.61
+STU10906,Alangilan Senior High School,11,89.98,53.09,67.64,95.67,15.16,7,Yes,Personal,Moderate,On Track,60.36
+STU10907,Batangas City South National High School,7,99.75,51.28,55.32,92.77,16.36,0,Yes,Shared,Moderate,On Track,53.3
+STU10908,Alangilan Senior High School,8,76.95,79.98,86.6,57.59,19.76,3,Yes,Personal,Moderate,On Track,83.29
+STU10909,Batangas City East Integrated School,8,70.7,53.58,62.68,82.72,8.04,1,Yes,Shared,Moderate,On Track,58.13
+STU10910,Balagtas Learning Center,8,83.17,96.67,77.39,89.75,15.19,1,Yes,Personal,Low,On Track,87.03
+STU10911,Batangas City South National High School,11,83.66,96.85,73.37,79.77,12.45,6,Yes,Shared,Low,On Track,85.11
+STU10912,Alangilan Senior High School,12,71.23,77.3,93.26,99.24,13.67,1,Yes,Shared,Low,On Track,85.28
+STU10913,Batangas City Science Academy,12,86.46,80.83,51.71,85.87,15.06,6,Yes,Personal,Moderate,On Track,66.27
+STU10914,Kumintang Ibaba Integrated School,11,65.49,64.59,51.28,59.69,15.24,7,Yes,Personal,High,At Risk,57.94
+STU10915,Pallocan West National High School,8,97.47,53.2,61.52,63.92,17.83,6,Yes,Personal,High,At Risk,57.36
+STU10916,Pallocan West National High School,12,74.26,86.87,68.72,92.18,7.64,1,Yes,Personal,Low,On Track,77.8
+STU10917,Balagtas Learning Center,10,66.38,55.09,61.42,99.85,13.42,1,Yes,Personal,Moderate,On Track,58.26
+STU10918,Batangas City South National High School,10,68.79,54.28,86.98,59.43,6.33,3,Yes,Personal,Moderate,On Track,70.63
+STU10919,Kumintang Ibaba Integrated School,11,73.41,65.56,58.49,59.51,12.3,4,Yes,Shared,High,At Risk,62.03
+STU10920,Batangas City Science Academy,11,74.59,50.62,49.66,89.35,15.27,6,Yes,Personal,High,At Risk,50.14
+STU10921,Kumintang Ibaba Integrated School,12,66.15,71.7,67.76,57.9,16.03,3,Yes,Personal,Moderate,On Track,69.73
+STU10922,Pallocan West National High School,10,74.78,85.38,87.54,58.09,8.98,1,Yes,Personal,Moderate,On Track,86.46
+STU10923,Batangas City South National High School,10,71.75,90.07,91.78,95.0,10.67,7,Yes,Personal,Moderate,On Track,90.92
+STU10924,Batangas City South National High School,11,78.25,80.22,85.33,91.02,7.34,7,Yes,Personal,Moderate,On Track,82.78
+STU10925,Batangas City Science Academy,8,78.48,92.34,75.68,94.67,4.21,5,No,Unknown,High,At Risk,84.01
+STU10926,Pallocan West National High School,8,76.87,70.33,84.83,84.27,5.95,5,No,Shared,Moderate,On Track,77.58
+STU10927,Alangilan Senior High School,10,76.48,92.44,82.48,69.51,18.33,7,Yes,Personal,Moderate,On Track,87.46
+STU10928,Alangilan Senior High School,7,68.14,75.32,57.89,95.78,6.87,3,Yes,Shared,Moderate,On Track,66.6
+STU10929,Kumintang Ibaba Integrated School,8,65.88,61.15,75.29,68.44,19.52,1,Yes,Personal,Moderate,On Track,68.22
+STU10930,Pallocan West National High School,11,72.07,97.21,87.38,67.4,5.59,4,Yes,Personal,Moderate,On Track,92.29
+STU10931,Kumintang Ibaba Integrated School,12,91.48,63.75,62.44,94.89,14.74,3,Yes,Shared,Moderate,On Track,63.1
+STU10932,Batangas City South National High School,10,99.68,51.31,80.97,85.64,11.9,6,Yes,Personal,Moderate,On Track,66.14
+STU10933,Kumintang Ibaba Integrated School,9,97.5,62.13,71.48,95.31,14.24,6,Yes,Personal,Moderate,On Track,66.81
+STU10934,Pallocan West National High School,9,82.65,68.33,72.67,62.02,13.24,3,Yes,Shared,Moderate,On Track,70.5
+STU10935,Batangas City Science Academy,11,83.61,67.57,49.95,97.85,14.43,2,Yes,Personal,Moderate,On Track,58.76
+STU10936,Batangas City South National High School,10,76.01,76.23,81.64,82.57,18.21,3,Yes,Personal,Low,On Track,78.94
+STU10937,Batangas City South National High School,7,92.09,94.16,92.61,85.06,11.71,5,Yes,Personal,Low,On Track,93.38
+STU10938,Pallocan West National High School,10,91.77,64.62,52.78,96.13,2.29,5,Yes,Shared,High,At Risk,58.7
+STU10939,Pallocan West National High School,9,94.55,76.04,65.14,72.13,6.15,4,Yes,Shared,Moderate,On Track,70.59
+STU10940,Kumintang Ibaba Integrated School,11,96.34,67.01,47.68,87.38,14.46,4,Yes,Unknown,High,At Risk,57.34
+STU10941,Alangilan Senior High School,12,80.2,91.09,46.63,83.82,10.39,7,Yes,Personal,Moderate,On Track,68.86
+STU10942,Batangas City Science Academy,12,91.84,57.88,99.43,90.45,11.42,2,Yes,Shared,Low,On Track,78.66
+STU10943,Pallocan West National High School,10,93.22,55.18,72.14,95.36,12.34,1,Yes,Personal,Low,On Track,63.66
+STU10944,Batangas City East Integrated School,9,75.8,75.15,64.55,85.6,8.27,6,Yes,Personal,Moderate,On Track,69.85
+STU10945,Batangas City East Integrated School,9,97.52,83.59,60.12,58.04,15.7,7,Yes,Personal,Moderate,On Track,71.86
+STU10946,Batangas City Science Academy,8,68.3,89.78,98.9,63.24,14.75,4,Yes,Shared,Moderate,On Track,94.34
+STU10947,Batangas City East Integrated School,12,99.8,79.48,58.87,97.93,14.57,3,No,Personal,Moderate,On Track,69.18
+STU10948,Batangas City Science Academy,12,91.95,88.69,84.91,98.59,14.59,2,Yes,Shared,Low,On Track,86.8
+STU10949,Batangas City South National High School,12,68.26,69.64,60.61,98.53,17.92,3,Yes,Personal,Moderate,On Track,65.12
+STU10950,Batangas City East Integrated School,8,87.97,51.64,48.88,56.66,12.31,0,Yes,Personal,Moderate,On Track,50.26
+STU10951,Alangilan Senior High School,8,66.2,55.8,82.58,72.21,19.37,4,Yes,Unknown,High,At Risk,69.19
+STU10952,Kumintang Ibaba Integrated School,12,91.96,51.94,45.09,89.19,3.26,2,Yes,Shared,Moderate,On Track,48.52
+STU10953,Alangilan Senior High School,10,92.97,66.45,82.17,88.88,13.01,2,No,Personal,Moderate,On Track,74.31
+STU10954,Balagtas Learning Center,11,86.08,74.77,58.77,58.87,14.62,4,Yes,Shared,Moderate,On Track,66.77
+STU10955,Kumintang Ibaba Integrated School,9,94.99,67.82,86.04,82.43,10.07,7,Yes,Personal,Moderate,On Track,76.93
+STU10956,Alangilan Senior High School,9,68.43,78.03,87.34,61.43,6.48,1,Yes,Shared,Moderate,On Track,82.68
+STU10957,Kumintang Ibaba Integrated School,10,74.66,74.03,84.83,77.19,11.45,7,Yes,Personal,Moderate,On Track,79.43
+STU10958,Batangas City Science Academy,11,79.5,83.9,46.35,65.79,7.93,4,Yes,Personal,High,At Risk,65.12
+STU10959,Alangilan Senior High School,9,66.49,83.35,83.71,57.39,18.27,7,Yes,Personal,Moderate,On Track,83.53
+STU10960,Batangas City South National High School,11,80.69,65.9,99.46,58.6,7.78,3,Yes,Personal,Moderate,On Track,82.68
+STU10961,Alangilan Senior High School,8,74.28,67.31,58.34,95.99,4.34,7,Yes,Personal,High,At Risk,62.82
+STU10962,Balagtas Learning Center,9,78.75,79.26,60.08,88.51,11.95,5,Yes,Personal,Moderate,On Track,69.67
+STU10963,Batangas City South National High School,12,79.88,79.82,89.74,96.93,8.52,5,Yes,Unknown,Moderate,On Track,84.78
+STU10964,Batangas City Science Academy,12,95.78,65.73,53.82,76.15,2.82,4,Yes,Personal,High,At Risk,59.78
+STU10965,Kumintang Ibaba Integrated School,12,74.46,66.52,81.33,73.6,11.73,3,Yes,Personal,Moderate,On Track,73.92
+STU10966,Kumintang Ibaba Integrated School,8,96.28,84.7,86.53,71.13,11.22,4,Yes,Personal,Moderate,On Track,85.62
+STU10967,Alangilan Senior High School,12,79.91,82.37,47.04,82.73,4.29,6,No,Personal,High,At Risk,64.7
+STU10968,Batangas City Science Academy,12,76.47,56.75,75.46,70.82,12.36,6,Yes,Personal,High,At Risk,66.1
+STU10969,Batangas City East Integrated School,12,82.59,72.05,76.67,88.58,11.78,0,Yes,Personal,Low,On Track,74.36
+STU10970,Alangilan Senior High School,7,79.62,94.64,61.69,91.06,15.7,5,Yes,Shared,Moderate,On Track,78.16
+STU10971,Alangilan Senior High School,11,74.01,51.82,93.2,94.41,7.87,6,No,Personal,High,At Risk,72.51
+STU10972,Pallocan West National High School,12,82.59,92.76,53.95,65.93,5.73,5,Yes,Unknown,High,At Risk,73.36
+STU10973,Pallocan West National High School,11,70.31,58.16,65.03,78.72,19.07,3,Yes,Personal,Moderate,On Track,61.6
+STU10974,Batangas City South National High School,8,77.32,75.36,91.68,65.06,11.66,2,Yes,Shared,Moderate,On Track,83.52
+STU10975,Batangas City South National High School,11,84.8,71.22,55.49,56.69,1.52,5,Yes,Personal,High,At Risk,63.36
+STU10976,Batangas City East Integrated School,7,79.47,50.51,90.18,86.85,16.59,5,Yes,Shared,Moderate,On Track,70.34
+STU10977,Kumintang Ibaba Integrated School,9,93.84,95.77,49.35,79.7,4.74,2,Yes,Shared,Moderate,On Track,72.56
+STU10978,Alangilan Senior High School,10,73.99,72.75,71.91,87.58,15.93,3,No,Personal,Moderate,On Track,72.33
+STU10979,Pallocan West National High School,9,98.94,97.71,49.14,58.94,14.4,2,Yes,Personal,Moderate,On Track,73.42
+STU10980,Kumintang Ibaba Integrated School,11,92.47,64.34,82.28,99.8,19.41,0,Yes,Personal,Low,On Track,73.31
+STU10981,Kumintang Ibaba Integrated School,8,98.87,93.31,88.48,99.75,19.35,0,Yes,Personal,Low,On Track,90.9
+STU10982,Pallocan West National High School,10,94.33,96.12,91.74,75.92,6.21,0,No,Unknown,Moderate,On Track,93.93
+STU10983,Kumintang Ibaba Integrated School,10,69.97,77.84,98.97,93.97,15.56,3,Yes,Personal,Low,On Track,88.4
+STU10984,Kumintang Ibaba Integrated School,10,83.43,60.13,81.96,65.96,7.02,4,Yes,Personal,Moderate,On Track,71.04
+STU10985,Kumintang Ibaba Integrated School,8,70.95,84.26,87.3,88.19,12.95,3,Yes,Unknown,Moderate,On Track,85.78
+STU10986,Kumintang Ibaba Integrated School,8,93.64,77.45,72.82,94.57,12.36,7,Yes,Shared,Low,On Track,75.13
+STU10987,Alangilan Senior High School,8,85.45,97.23,95.2,91.66,2.04,1,Yes,Shared,Low,On Track,96.22
+STU10988,Batangas City South National High School,9,74.22,71.96,80.41,91.53,1.1,3,Yes,Personal,Moderate,On Track,76.18
+STU10989,Balagtas Learning Center,10,97.54,63.43,93.6,75.84,2.1,1,Yes,Personal,Moderate,On Track,78.52
+STU10990,Alangilan Senior High School,9,69.03,56.91,57.95,91.9,3.43,2,No,Personal,High,At Risk,57.43
+STU10991,Pallocan West National High School,9,84.74,84.93,72.32,86.08,5.9,4,No,Personal,Moderate,On Track,78.62
+STU10992,Batangas City South National High School,8,90.24,98.71,85.14,60.96,18.23,2,Yes,Personal,Low,On Track,91.92
+STU10993,Pallocan West National High School,8,67.06,51.42,56.15,60.14,10.85,2,Yes,Personal,High,At Risk,53.78
+STU10994,Pallocan West National High School,10,85.92,87.02,56.62,89.74,16.14,5,Yes,Personal,Moderate,On Track,71.82
+STU10995,Kumintang Ibaba Integrated School,11,93.56,96.35,98.79,83.15,16.93,6,Yes,Personal,Low,On Track,97.57
+STU10996,Pallocan West National High School,8,67.36,53.74,68.9,78.37,14.96,1,Yes,Personal,Moderate,On Track,61.32
+STU10997,Alangilan Senior High School,12,82.93,55.51,55.0,95.83,8.44,0,Yes,Personal,Moderate,On Track,55.26
+STU10998,Batangas City Science Academy,10,74.05,84.6,63.23,84.68,17.41,1,Yes,Personal,Moderate,On Track,73.91
+STU10999,Pallocan West National High School,8,88.2,82.4,66.86,72.83,15.1,4,Yes,Personal,Moderate,On Track,74.63
+STU11000,Balagtas Learning Center,9,69.15,53.44,79.27,73.63,15.12,7,Yes,Shared,High,At Risk,66.35
+STU11001,Balagtas Learning Center,7,97.8,91.72,95.77,82.24,18.13,1,Yes,Shared,Low,On Track,93.74
+STU11002,Pallocan West National High School,7,96.32,76.17,99.26,89.21,12.37,0,Yes,Personal,Low,On Track,87.72
+STU11003,Batangas City Science Academy,9,71.51,95.36,80.84,80.4,11.04,4,Yes,Personal,Moderate,On Track,88.1
+STU11004,Batangas City East Integrated School,9,76.31,93.9,83.5,77.89,17.91,7,Yes,Personal,Moderate,On Track,88.7
+STU11005,Batangas City Science Academy,11,85.57,90.63,62.7,87.71,9.63,4,Yes,Personal,Moderate,On Track,76.66
+STU11006,Balagtas Learning Center,7,90.13,75.79,92.14,86.74,16.42,7,Yes,Personal,Low,On Track,83.96
+STU11007,Pallocan West National High School,12,80.49,62.59,56.98,92.37,2.02,5,Yes,Unknown,High,At Risk,59.78
+STU11008,Balagtas Learning Center,8,70.47,75.3,50.85,57.81,1.02,0,No,Personal,High,At Risk,63.08
+STU11009,Pallocan West National High School,7,68.65,55.04,98.53,88.97,11.04,3,No,Personal,Moderate,On Track,76.78
+STU11010,Batangas City South National High School,11,99.99,82.94,92.53,78.12,2.4,6,No,Shared,Moderate,On Track,87.74
+STU11011,Balagtas Learning Center,11,80.94,56.7,61.7,58.36,19.55,4,No,Personal,High,At Risk,59.2
+STU11012,Batangas City South National High School,10,95.54,75.56,82.13,85.56,1.1,1,Yes,Personal,Low,On Track,78.84
+STU11013,Alangilan Senior High School,7,81.88,52.72,70.69,87.24,14.64,1,No,Personal,Moderate,On Track,61.7
+STU11014,Pallocan West National High School,7,97.28,64.98,62.77,78.56,5.62,5,No,Unknown,High,At Risk,63.88
+STU11015,Balagtas Learning Center,9,68.07,61.6,60.77,90.72,19.38,3,Yes,Personal,Moderate,On Track,61.18
+STU11016,Alangilan Senior High School,9,68.99,81.0,52.48,68.51,8.25,4,No,Shared,High,At Risk,66.74
+STU11017,Pallocan West National High School,12,97.54,89.34,75.21,64.09,1.52,2,Yes,Shared,Moderate,On Track,82.28
+STU11018,Batangas City East Integrated School,8,98.16,52.87,69.56,70.78,1.51,2,Yes,Personal,Moderate,On Track,61.22
+STU11019,Batangas City East Integrated School,8,76.02,92.51,73.17,73.45,11.51,5,No,Shared,High,At Risk,82.84
+STU11020,Batangas City East Integrated School,12,77.43,93.04,56.84,86.32,19.75,0,Yes,Personal,Moderate,On Track,74.94
+STU11021,Batangas City East Integrated School,7,80.84,67.11,96.62,93.05,19.62,3,Yes,Personal,Low,On Track,81.87
+STU11022,Batangas City Science Academy,7,79.57,82.95,80.12,87.44,7.41,2,Yes,Personal,Low,On Track,81.54
+STU11023,Balagtas Learning Center,9,71.65,70.13,94.48,62.83,10.17,6,Yes,Unknown,High,At Risk,82.3
+STU11024,Balagtas Learning Center,9,96.44,57.71,51.01,71.48,2.91,5,No,Personal,High,At Risk,54.36
+STU11025,Batangas City East Integrated School,10,73.87,76.43,79.26,62.13,10.92,3,No,Personal,Moderate,On Track,77.84
+STU11026,Batangas City East Integrated School,12,89.68,54.32,91.72,85.9,12.39,2,Yes,Unknown,Moderate,On Track,73.02
+STU11027,Batangas City South National High School,12,67.35,93.92,63.2,66.17,5.77,1,No,Personal,High,At Risk,78.56
+STU11028,Pallocan West National High School,8,66.36,96.21,55.73,78.64,12.63,1,Yes,Shared,Moderate,On Track,75.97
+STU11029,Alangilan Senior High School,12,87.88,91.08,59.58,90.63,18.09,2,No,Shared,Moderate,On Track,75.33
+STU11030,Pallocan West National High School,10,76.87,78.13,60.01,85.19,1.02,6,Yes,Personal,High,At Risk,69.07
+STU11031,Batangas City South National High School,7,87.94,77.88,69.6,68.43,5.35,0,Yes,Shared,Low,On Track,73.74
+STU11032,Balagtas Learning Center,12,68.29,99.23,62.93,69.98,4.99,0,Yes,Shared,High,At Risk,81.08
+STU11033,Alangilan Senior High School,7,98.24,62.4,59.92,84.4,3.35,4,Yes,Personal,High,At Risk,61.16
+STU11034,Batangas City East Integrated School,10,91.2,53.8,80.67,79.73,4.16,1,Yes,Unknown,Moderate,On Track,67.24
+STU11035,Balagtas Learning Center,11,95.67,78.1,47.92,59.34,12.89,6,Yes,Unknown,High,At Risk,63.01
+STU11036,Batangas City Science Academy,8,69.78,66.44,63.72,94.33,2.95,6,Yes,Shared,High,At Risk,65.08
+STU11037,Batangas City East Integrated School,8,76.21,66.12,82.94,78.07,15.03,6,Yes,Personal,Moderate,On Track,74.53
+STU11038,Pallocan West National High School,9,77.89,50.35,54.67,76.3,17.85,3,Yes,Personal,Moderate,On Track,52.51
+STU11039,Balagtas Learning Center,12,83.8,79.81,57.15,63.93,18.61,3,Yes,Personal,Moderate,On Track,68.48
+STU11040,Kumintang Ibaba Integrated School,8,75.39,63.2,56.04,71.96,13.54,3,Yes,Personal,High,At Risk,59.62
+STU11041,Balagtas Learning Center,10,67.12,59.39,45.05,69.98,4.75,1,Yes,Personal,High,At Risk,52.22
+STU11042,Alangilan Senior High School,9,77.91,52.02,71.06,67.18,2.62,4,Yes,Personal,High,At Risk,61.54
+STU11043,Alangilan Senior High School,7,73.91,68.22,47.14,80.53,5.41,6,Yes,Shared,High,At Risk,57.68
+STU11044,Kumintang Ibaba Integrated School,11,78.51,93.95,60.01,75.8,19.28,2,Yes,Personal,Moderate,On Track,76.98
+STU11045,Batangas City South National High School,11,71.89,66.83,99.71,95.01,19.28,0,Yes,Personal,Moderate,On Track,83.27
+STU11046,Batangas City South National High School,10,74.17,83.95,95.51,97.36,8.26,4,Yes,Shared,Moderate,On Track,89.73
+STU11047,Kumintang Ibaba Integrated School,8,86.94,87.83,56.83,64.88,7.19,3,Yes,Personal,Moderate,On Track,72.33
+STU11048,Kumintang Ibaba Integrated School,7,78.59,66.41,62.05,59.5,10.69,6,Yes,Unknown,High,At Risk,64.23
+STU11049,Batangas City East Integrated School,9,77.09,91.08,70.5,90.34,6.54,6,No,Shared,Moderate,On Track,80.79
+STU11050,Pallocan West National High School,10,83.69,84.59,91.44,99.77,19.61,7,Yes,Personal,Low,On Track,88.02
+STU11051,Alangilan Senior High School,10,92.02,77.96,89.15,93.86,5.2,3,Yes,Personal,Low,On Track,83.56
+STU11052,Pallocan West National High School,8,78.26,50.05,51.94,56.07,8.01,7,Yes,Shared,High,At Risk,51.0
+STU11053,Batangas City Science Academy,10,85.56,51.75,51.84,66.31,9.16,0,Yes,Personal,Moderate,On Track,51.8
+STU11054,Batangas City East Integrated School,8,98.82,99.54,67.92,56.95,3.38,2,Yes,Shared,Moderate,On Track,83.73
+STU11055,Batangas City Science Academy,11,83.27,89.11,92.86,91.94,8.27,2,Yes,Personal,Low,On Track,90.98
+STU11056,Pallocan West National High School,11,96.84,96.88,93.51,81.16,17.28,7,No,Personal,Moderate,On Track,95.2
+STU11057,Balagtas Learning Center,10,92.78,95.12,50.91,78.12,3.67,4,No,Personal,High,At Risk,73.02
+STU11058,Alangilan Senior High School,7,67.06,51.02,76.59,79.95,12.1,2,Yes,Shared,Moderate,On Track,63.81
+STU11059,Alangilan Senior High School,12,80.02,89.59,53.56,66.36,8.73,1,Yes,Unknown,Moderate,On Track,71.58
+STU11060,Balagtas Learning Center,7,89.44,72.56,82.74,82.07,4.24,6,Yes,Shared,Moderate,On Track,77.65
+STU11061,Kumintang Ibaba Integrated School,12,99.53,89.48,95.4,56.38,1.23,5,Yes,Personal,Moderate,On Track,92.44
+STU11062,Batangas City South National High School,7,81.04,50.34,70.01,84.07,6.19,6,No,Shared,Moderate,On Track,60.18
+STU11063,Kumintang Ibaba Integrated School,10,68.25,64.41,49.57,88.05,2.17,3,Yes,Personal,High,At Risk,56.99
+STU11064,Balagtas Learning Center,7,84.67,87.57,76.86,85.29,8.16,1,Yes,Personal,Low,On Track,82.22
+STU11065,Alangilan Senior High School,7,69.43,89.65,67.47,69.95,16.39,2,Yes,Unknown,High,At Risk,78.56
+STU11066,Batangas City Science Academy,11,91.3,80.99,89.6,92.18,14.67,4,Yes,Personal,Low,On Track,85.29
+STU11067,Kumintang Ibaba Integrated School,11,82.77,65.06,63.72,87.2,19.0,1,Yes,Unknown,Moderate,On Track,64.39
+STU11068,Alangilan Senior High School,7,90.32,65.52,93.12,60.77,9.11,0,Yes,Personal,Moderate,On Track,79.32
+STU11069,Batangas City East Integrated School,12,95.43,98.34,60.05,63.78,14.45,6,Yes,Personal,Moderate,On Track,79.19
+STU11070,Kumintang Ibaba Integrated School,8,87.01,71.96,53.66,83.67,13.64,4,Yes,Personal,Moderate,On Track,62.81
+STU11071,Batangas City South National High School,8,86.44,72.36,61.86,68.02,5.12,3,No,Unknown,High,At Risk,67.11
+STU11072,Balagtas Learning Center,8,91.41,77.62,46.92,60.37,6.77,4,Yes,Personal,Moderate,On Track,62.27
+STU11073,Pallocan West National High School,9,94.49,70.48,60.47,61.97,11.07,5,Yes,Shared,Moderate,On Track,65.47
+STU11074,Pallocan West National High School,8,95.42,77.63,81.31,62.45,16.14,0,Yes,Personal,Low,On Track,79.47
+STU11075,Batangas City South National High School,9,66.28,71.62,52.83,76.5,9.77,3,Yes,Shared,Moderate,On Track,62.22
+STU11076,Kumintang Ibaba Integrated School,8,84.47,91.34,51.13,82.33,5.33,2,No,Personal,Moderate,On Track,71.24
+STU11077,Batangas City South National High School,7,72.57,95.45,52.28,62.94,19.88,0,Yes,Personal,Moderate,On Track,73.87
+STU11078,Alangilan Senior High School,9,95.11,96.61,49.27,87.06,3.2,0,Yes,Shared,Moderate,On Track,72.94
+STU11079,Balagtas Learning Center,11,87.69,78.21,93.1,67.65,19.16,3,Yes,Shared,Low,On Track,85.66
+STU11080,Batangas City Science Academy,11,79.71,72.11,96.93,69.02,16.37,4,Yes,Personal,Moderate,On Track,84.52
+STU11081,Batangas City Science Academy,9,71.58,85.26,47.56,65.06,16.94,4,No,Personal,High,At Risk,66.41
+STU11082,Batangas City Science Academy,8,76.87,91.92,86.8,90.33,16.1,6,Yes,Personal,Moderate,On Track,89.36
+STU11083,Pallocan West National High School,11,89.63,78.15,85.54,98.19,4.96,3,Yes,Unknown,Moderate,On Track,81.84
+STU11084,Batangas City South National High School,11,72.15,85.0,99.83,77.16,13.02,4,Yes,Shared,Moderate,On Track,92.42
+STU11085,Balagtas Learning Center,11,68.28,87.49,64.13,56.89,15.38,6,Yes,Shared,High,At Risk,75.81
+STU11086,Balagtas Learning Center,12,96.08,83.82,60.7,66.73,15.17,5,Yes,Shared,Moderate,On Track,72.26
+STU11087,Batangas City Science Academy,11,91.75,87.31,69.92,62.11,6.16,7,Yes,Shared,Moderate,On Track,78.62
+STU11088,Kumintang Ibaba Integrated School,12,71.99,60.43,92.11,92.92,4.44,1,Yes,Personal,Moderate,On Track,76.27
+STU11089,Batangas City East Integrated School,9,75.23,74.92,85.07,58.82,7.23,6,Yes,Personal,Moderate,On Track,80.0
+STU11090,Pallocan West National High School,9,99.02,79.41,70.94,98.49,10.12,5,Yes,Shared,Low,On Track,75.18
+STU11091,Pallocan West National High School,8,89.79,50.12,58.45,81.48,11.9,4,Yes,Personal,Moderate,On Track,54.28
+STU11092,Balagtas Learning Center,8,86.37,92.8,84.99,78.3,16.9,0,Yes,Personal,Low,On Track,88.9
+STU11093,Alangilan Senior High School,11,75.77,80.5,92.0,93.13,15.61,4,Yes,Shared,Moderate,On Track,86.25
+STU11094,Alangilan Senior High School,11,75.47,56.46,67.0,56.24,13.85,6,Yes,Shared,High,At Risk,61.73
+STU11095,Batangas City East Integrated School,11,66.38,90.82,81.77,89.97,6.01,5,Yes,Shared,Moderate,On Track,86.29
+STU11096,Balagtas Learning Center,8,90.5,85.85,67.01,60.25,10.1,0,Yes,Personal,Moderate,On Track,76.43
+STU11097,Balagtas Learning Center,9,66.51,87.91,71.32,92.84,7.37,2,Yes,Unknown,Moderate,On Track,79.61
+STU11098,Batangas City East Integrated School,8,65.17,69.6,73.87,78.81,5.46,4,Yes,Personal,Moderate,On Track,71.74
+STU11099,Pallocan West National High School,12,90.53,92.71,87.66,57.75,1.19,6,Yes,Personal,Moderate,On Track,90.18
+STU11100,Pallocan West National High School,8,98.21,70.7,98.76,92.5,7.45,3,Yes,Unknown,Low,On Track,84.73
+STU11101,Pallocan West National High School,7,91.48,78.53,69.44,56.23,5.87,6,No,Shared,Moderate,On Track,73.98
+STU11102,Batangas City Science Academy,10,81.51,50.03,63.83,61.23,11.87,6,Yes,Unknown,High,At Risk,56.93
+STU11103,Batangas City South National High School,12,82.01,82.24,65.55,90.9,2.18,2,Yes,Shared,Moderate,On Track,73.9
+STU11104,Alangilan Senior High School,12,80.26,85.91,52.36,75.92,6.14,1,No,Shared,Moderate,On Track,69.13
+STU11105,Batangas City South National High School,7,76.36,78.36,61.33,94.66,1.85,7,Yes,Personal,High,At Risk,69.84
+STU11106,Batangas City South National High School,8,83.26,74.83,49.75,83.59,13.19,4,Yes,Personal,Moderate,On Track,62.29
+STU11107,Batangas City Science Academy,7,80.09,90.5,68.53,83.06,11.8,6,Yes,Unknown,Moderate,On Track,79.52
+STU11108,Batangas City Science Academy,8,85.94,84.07,54.2,68.15,7.41,7,Yes,Shared,Moderate,On Track,69.13
+STU11109,Batangas City East Integrated School,10,96.43,63.9,64.05,61.02,3.8,3,Yes,Personal,High,At Risk,63.97
+STU11110,Kumintang Ibaba Integrated School,8,99.83,97.95,88.65,98.25,19.2,0,Yes,Personal,Low,On Track,93.3
+STU11111,Batangas City South National High School,7,67.76,85.36,58.53,59.72,12.1,7,Yes,Personal,High,At Risk,71.94
+STU11112,Batangas City South National High School,10,78.46,99.4,78.65,78.81,13.9,4,Yes,Personal,Moderate,On Track,89.02
+STU11113,Alangilan Senior High School,7,71.32,98.56,94.56,67.27,11.1,0,Yes,Shared,Moderate,On Track,96.56
+STU11114,Batangas City South National High School,8,77.32,95.95,76.18,66.89,16.32,4,Yes,Personal,Moderate,On Track,86.06
+STU11115,Pallocan West National High School,7,75.06,87.77,55.66,81.76,18.03,0,Yes,Personal,Moderate,On Track,71.72
+STU11116,Batangas City Science Academy,7,71.11,80.47,63.96,90.91,8.27,2,Yes,Unknown,Moderate,On Track,72.22
+STU11117,Kumintang Ibaba Integrated School,9,91.74,58.61,77.47,89.97,14.11,2,Yes,Personal,Low,On Track,68.04
+STU11118,Balagtas Learning Center,12,82.37,77.17,72.86,94.1,5.37,3,No,Personal,Low,On Track,75.02
+STU11119,Pallocan West National High School,11,97.17,88.27,53.17,68.18,13.39,4,Yes,Personal,Moderate,On Track,70.72
+STU11120,Batangas City East Integrated School,7,66.14,76.04,69.57,75.96,8.58,6,Yes,Personal,Moderate,On Track,72.81
+STU11121,Batangas City East Integrated School,7,67.34,93.41,74.87,55.42,1.13,2,Yes,Personal,Moderate,On Track,84.14
+STU11122,Batangas City South National High School,9,79.11,55.48,59.7,88.61,19.16,5,Yes,Personal,High,At Risk,57.59
+STU11123,Batangas City South National High School,10,67.81,69.05,78.68,68.61,17.5,7,Yes,Personal,High,At Risk,73.87
+STU11124,Balagtas Learning Center,11,74.2,75.3,48.86,80.27,6.53,5,Yes,Personal,Moderate,On Track,62.08
+STU11125,Balagtas Learning Center,11,99.51,71.62,63.51,62.62,19.96,2,Yes,Personal,Moderate,On Track,67.56
+STU11126,Balagtas Learning Center,9,72.31,55.43,89.24,91.87,7.03,5,Yes,Personal,Moderate,On Track,72.33
+STU11127,Kumintang Ibaba Integrated School,8,71.93,57.68,59.26,91.78,9.72,2,No,Unknown,High,At Risk,58.47
+STU11128,Pallocan West National High School,7,85.08,91.88,78.28,94.49,17.17,3,Yes,Personal,Low,On Track,85.08
+STU11129,Kumintang Ibaba Integrated School,7,82.43,74.22,67.55,57.07,6.79,5,Yes,Personal,Moderate,On Track,70.88
+STU11130,Alangilan Senior High School,7,85.32,52.44,62.41,99.66,9.56,2,Yes,Shared,Moderate,On Track,57.42
+STU11131,Kumintang Ibaba Integrated School,12,78.19,50.82,95.39,66.15,13.65,0,Yes,Personal,Moderate,On Track,73.1
+STU11132,Balagtas Learning Center,8,93.94,73.67,63.88,68.92,3.48,6,Yes,Personal,High,At Risk,68.78
+STU11133,Balagtas Learning Center,11,69.85,58.22,58.02,66.22,9.02,5,No,Shared,High,At Risk,58.12
+STU11134,Kumintang Ibaba Integrated School,10,79.99,85.26,95.01,67.04,6.88,0,Yes,Personal,Moderate,On Track,90.14
+STU11135,Batangas City East Integrated School,10,89.14,89.77,86.03,79.87,13.86,3,No,Personal,Low,On Track,87.9
+STU11136,Balagtas Learning Center,9,95.39,61.41,82.5,65.79,3.58,2,Yes,Shared,Moderate,On Track,71.96
+STU11137,Alangilan Senior High School,11,77.94,79.61,47.72,72.72,5.42,7,Yes,Shared,High,At Risk,63.66
+STU11138,Balagtas Learning Center,7,84.87,57.72,52.22,84.5,14.52,7,Yes,Personal,Moderate,On Track,54.97
+STU11139,Pallocan West National High School,7,67.42,65.18,80.11,92.62,3.97,5,No,Personal,High,At Risk,72.65
+STU11140,Batangas City Science Academy,9,70.96,94.44,56.52,86.17,9.02,3,Yes,Personal,Moderate,On Track,75.48
+STU11141,Alangilan Senior High School,9,67.42,77.2,57.41,81.74,14.54,0,Yes,Shared,Moderate,On Track,67.31
+STU11142,Batangas City Science Academy,10,90.48,94.29,87.85,61.65,15.54,1,Yes,Personal,Low,On Track,91.07
+STU11143,Balagtas Learning Center,11,75.08,61.26,60.73,91.73,2.8,0,Yes,Personal,High,At Risk,61.0
+STU11144,Alangilan Senior High School,10,90.33,66.5,48.94,56.68,17.19,6,Yes,Personal,High,At Risk,57.72
+STU11145,Pallocan West National High School,8,67.32,73.55,47.0,66.89,14.76,0,Yes,Unknown,High,At Risk,60.28
+STU11146,Pallocan West National High School,8,95.19,74.0,69.37,57.57,7.45,5,Yes,Personal,Moderate,On Track,71.68
+STU11147,Balagtas Learning Center,11,94.24,99.88,78.94,85.03,15.51,7,Yes,Personal,Low,On Track,89.41
+STU11148,Kumintang Ibaba Integrated School,8,68.11,55.72,92.79,71.58,14.84,2,Yes,Personal,Moderate,On Track,74.26
+STU11149,Balagtas Learning Center,10,65.83,92.6,51.09,84.34,12.42,5,Yes,Shared,Moderate,On Track,71.84
+STU11150,Alangilan Senior High School,10,66.97,93.18,55.82,70.62,11.61,7,Yes,Personal,High,At Risk,74.5
+STU11151,Pallocan West National High School,11,94.88,77.66,74.14,75.51,14.96,3,Yes,Shared,Low,On Track,75.9
+STU11152,Pallocan West National High School,11,73.21,67.2,65.03,75.61,19.99,3,Yes,Personal,Moderate,On Track,66.12
+STU11153,Batangas City Science Academy,9,84.19,75.96,71.54,57.05,11.99,1,No,Personal,Moderate,On Track,73.75
+STU11154,Alangilan Senior High School,8,79.92,64.62,95.83,74.36,16.37,3,Yes,Personal,Moderate,On Track,80.22
+STU11155,Kumintang Ibaba Integrated School,9,92.84,89.96,74.97,83.85,15.14,6,Yes,Personal,Low,On Track,82.46
+STU11156,Batangas City East Integrated School,9,82.11,74.91,67.83,79.57,17.26,5,Yes,Personal,Moderate,On Track,71.37
+STU11157,Balagtas Learning Center,8,82.52,96.29,99.42,58.39,19.14,1,Yes,Shared,Low,On Track,97.86
+STU11158,Alangilan Senior High School,10,99.62,81.13,48.59,85.06,4.67,4,Yes,Personal,Moderate,On Track,64.86
+STU11159,Alangilan Senior High School,8,70.25,75.72,96.27,68.9,4.14,5,Yes,Shared,High,At Risk,86.0
+STU11160,Kumintang Ibaba Integrated School,10,94.07,85.55,72.59,55.65,12.14,0,Yes,Personal,Low,On Track,79.07
+STU11161,Pallocan West National High School,11,66.81,75.2,72.71,62.0,9.54,6,Yes,Personal,Moderate,On Track,73.96
+STU11162,Balagtas Learning Center,12,81.72,95.23,95.71,77.39,11.84,1,Yes,Personal,Low,On Track,95.47
+STU11163,Pallocan West National High School,7,96.02,59.22,72.9,68.97,16.16,2,Yes,Personal,Moderate,On Track,66.06
+STU11164,Pallocan West National High School,11,88.28,98.67,69.11,86.25,18.7,3,Yes,Personal,Low,On Track,83.89
+STU11165,Batangas City East Integrated School,7,88.98,90.61,59.99,65.83,8.93,4,Yes,Unknown,High,At Risk,75.3
+STU11166,Batangas City East Integrated School,9,74.22,93.04,81.23,89.78,14.64,7,Yes,Unknown,Moderate,On Track,87.14
+STU11167,Alangilan Senior High School,8,79.65,74.15,76.33,67.89,4.74,1,Yes,Shared,Moderate,On Track,75.24
+STU11168,Batangas City Science Academy,7,77.83,91.86,56.79,82.94,11.16,2,No,Shared,Moderate,On Track,74.32
+STU11169,Batangas City Science Academy,8,83.25,65.34,84.02,90.96,1.41,3,Yes,Personal,Moderate,On Track,74.68
+STU11170,Kumintang Ibaba Integrated School,7,81.18,88.1,80.42,72.35,10.57,6,No,Personal,Moderate,On Track,84.26
+STU11171,Kumintang Ibaba Integrated School,11,76.44,57.02,66.85,57.11,11.36,7,Yes,Personal,High,At Risk,61.94
+STU11172,Alangilan Senior High School,7,75.69,65.35,45.24,79.1,14.97,3,No,Shared,High,At Risk,55.3
+STU11173,Batangas City South National High School,9,73.78,72.29,69.56,99.79,13.34,5,Yes,Personal,Moderate,On Track,70.93
+STU11174,Batangas City East Integrated School,11,77.78,66.12,45.33,98.6,7.81,7,Yes,Personal,High,At Risk,55.72
+STU11175,Alangilan Senior High School,12,70.25,69.35,49.12,64.95,1.11,6,Yes,Shared,High,At Risk,59.24
+STU11176,Alangilan Senior High School,12,95.52,91.01,68.68,89.01,3.19,5,Yes,Personal,Moderate,On Track,79.84
+STU11177,Batangas City South National High School,7,86.07,62.83,49.51,70.52,19.49,4,No,Shared,High,At Risk,56.17
+STU11178,Batangas City South National High School,12,69.68,87.26,60.16,62.21,18.52,7,Yes,Personal,High,At Risk,73.71
+STU11179,Batangas City East Integrated School,10,89.29,53.69,81.05,84.97,7.18,1,Yes,Shared,Low,On Track,67.37
+STU11180,Kumintang Ibaba Integrated School,8,94.67,88.29,61.97,77.54,5.92,2,Yes,Shared,Low,On Track,75.13
+STU11181,Batangas City Science Academy,9,73.31,89.6,99.87,79.27,9.29,5,Yes,Personal,Moderate,On Track,94.74
+STU11182,Kumintang Ibaba Integrated School,12,70.27,70.08,95.4,92.23,14.11,0,Yes,Personal,Low,On Track,82.74
+STU11183,Pallocan West National High School,9,65.3,86.12,77.19,70.14,7.78,4,No,Personal,High,At Risk,81.66
+STU11184,Alangilan Senior High School,8,66.65,95.76,98.18,85.02,2.28,6,Yes,Personal,Moderate,On Track,96.97
+STU11185,Alangilan Senior High School,12,91.68,90.04,92.74,71.48,8.65,1,Yes,Personal,Low,On Track,91.39
+STU11186,Batangas City East Integrated School,12,99.55,69.52,62.54,56.92,5.95,6,Yes,Personal,High,At Risk,66.03
+STU11187,Kumintang Ibaba Integrated School,12,66.57,74.21,86.23,72.01,7.17,3,No,Personal,Moderate,On Track,80.22
+STU11188,Pallocan West National High School,12,91.18,88.97,52.53,97.75,4.1,6,Yes,Personal,Moderate,On Track,70.75
+STU11189,Batangas City East Integrated School,12,67.52,64.63,82.65,76.75,13.52,5,Yes,Personal,Moderate,On Track,73.64
+STU11190,Alangilan Senior High School,9,85.72,90.19,72.01,59.87,11.01,1,No,Unknown,Moderate,On Track,81.1
+STU11191,Batangas City South National High School,8,91.46,66.4,45.93,85.95,6.15,5,Yes,Personal,Moderate,On Track,56.17
+STU11192,Batangas City South National High School,10,77.57,90.3,60.08,98.35,11.52,0,Yes,Personal,Moderate,On Track,75.19
+STU11193,Kumintang Ibaba Integrated School,8,65.38,54.34,97.55,95.86,10.36,1,Yes,Personal,Moderate,On Track,75.94
+STU11194,Pallocan West National High School,9,85.83,52.22,62.37,80.74,16.12,7,Yes,Personal,Moderate,On Track,57.3
+STU11195,Kumintang Ibaba Integrated School,10,99.69,99.88,54.98,71.93,19.16,7,No,Unknown,High,At Risk,77.43
+STU11196,Kumintang Ibaba Integrated School,12,74.02,93.47,55.31,81.13,3.48,0,No,Personal,High,At Risk,74.39
+STU11197,Batangas City Science Academy,8,71.63,94.14,71.36,91.72,17.79,3,Yes,Shared,Low,On Track,82.75
+STU11198,Balagtas Learning Center,8,69.34,97.56,91.35,93.76,14.39,0,No,Personal,Moderate,On Track,94.46
+STU11199,Kumintang Ibaba Integrated School,11,84.43,71.92,86.69,91.85,14.16,2,Yes,Shared,Low,On Track,79.31

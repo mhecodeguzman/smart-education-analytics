@@ -1,0 +1,12 @@
+[Unit]
+Description=Education Analytics Pipeline Service
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/education_big_data_project
+ExecStart=/opt/education_big_data_project/.venv/bin/python -m scripts.run_pipeline
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
