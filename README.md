@@ -17,14 +17,6 @@ an interactive dashboard.
 
 ---
 
-## Screenshots
-
-<!-- Add yours: run the dashboard, screenshot it, save into docs/ -->
-![Dashboard](docs/dashboard.png)
-![API docs](docs/api.png)
-
----
-
 ## Results
 
 A Random Forest classifier (150 trees) predicts whether a student is `At Risk`
