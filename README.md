@@ -12,10 +12,8 @@ an interactive dashboard.
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
 ![Hadoop](https://img.shields.io/badge/Hadoop_HDFS-3.3.6-66CCFF?logo=apachehadoop&logoColor=black)
 
-> Built as a final project for CpEE 402 (Cognate Elective 2 — Big Data) at
-> Batangas State University. The dataset is **synthetic**, modelled on seven
-> secondary schools in Batangas City, Philippines. No real student records are
-> used anywhere in this repository.
+> The dataset is **synthetic**, modelled on seven secondary schools in Batangas
+> City. No real student records are used anywhere in this repository.
 
 Screenshots of the dashboard, the analysis views and the Hadoop NameNode are in
 [`docs/`](docs).
