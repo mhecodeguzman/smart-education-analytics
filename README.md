@@ -10,10 +10,32 @@ an interactive dashboard.
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688?logo=fastapi&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.40-FF4B4B?logo=streamlit&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![Hadoop](https://img.shields.io/badge/Hadoop_HDFS-3.3.6-66CCFF?logo=apachehadoop&logoColor=black)
 
-> Built as a final project for a Big Data course. The dataset is **synthetic**,
-> modelled on seven secondary schools in Batangas City, Philippines. No real
-> student records are used anywhere in this repository.
+> Built as a final project for CpEE 402 (Cognate Elective 2 — Big Data) at
+> Batangas State University. The dataset is **synthetic**, modelled on seven
+> secondary schools in Batangas City, Philippines. No real student records are
+> used anywhere in this repository.
+
+---
+
+## Screenshots
+
+**Dashboard** — filter by school and grade level, with headline metrics across 1,200 students.
+
+![Dashboard](docs/dashboard.png)
+
+**Analysis** — attendance against exam average, coloured by predicted status, above the record table.
+
+![Analysis](docs/analysis.png)
+
+**Single-student prediction** — the trained model scored through the dashboard form.
+
+![Prediction](docs/prediction.png)
+
+**Storage layer** — Hadoop HDFS NameNode holding the raw, clean and model directories.
+
+![HDFS](docs/hdfs.png)
 
 ---
 
@@ -210,6 +232,36 @@ Stated plainly, because they shape how far the results can be trusted:
 
 ---
 
+## Deployment environment
+
+The prototype ran on **Ubuntu Server 24.04 inside Oracle VirtualBox**, which gave it
+a Linux server environment rather than a developer laptop.
+
+| Component | Role |
+|---|---|
+| Hadoop HDFS 3.3.6 | Big-data storage layer, with `raw`, `clean` and `model` directories |
+| PySpark | Installed for distributed processing as the dataset grows |
+| systemd | `services/education_pipeline.service` runs the pipeline as a managed service |
+| VirtualBox port forwarding | Controlled network access to the API and dashboard |
+
+The HDFS transfers were performed through the Hadoop CLI rather than from the
+Python scripts, so they are not reproduced in this repository. SQLite is the
+relational layer the application actually queries; HDFS held the file-level
+artefacts.
+
+---
+
+## Team
+
+Group 8 — Bachelor of Science in Computer Engineering, Batangas State University,
+Alangilan Campus. Course adviser: Engr. Kurt Cydrick Atienza.
+
+Crisenciano Altamirano Jr. · **Mheco De Guzman** · Akisha Gweneth Eleazar ·
+Erlynne Evangelista · Romavele Anne Jolo · Cedrick Madlangbayan
+
+---
+
 ## Tech stack
 
-Python · pandas · NumPy · scikit-learn · FastAPI · Streamlit · Plotly · SQLite · joblib
+Python · pandas · NumPy · scikit-learn · FastAPI · Streamlit · Plotly · SQLite ·
+joblib · Hadoop HDFS · PySpark · Ubuntu Server
