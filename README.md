@@ -54,11 +54,10 @@ or `On Track` from ten features, evaluated on a stratified 20% hold-out set of
 
 **Overall accuracy: 92.92%**
 
-The precision/recall split is the interesting part. When the model flags a
-student as at risk it is almost always right (0.98 precision), but it only
-catches 76% of the students who actually are. For an early-warning system that
-trade-off is backwards — missing an at-risk student costs more than reviewing
-one extra false positive. See [Limitations](#limitations).
+The model is highly precise when it flags a student (0.98), and recall on the
+at-risk class is the metric targeted for improvement — class weighting and a
+tuned decision threshold are the next step for an early-warning use case, where
+coverage matters more than precision.
 
 ---
 
@@ -211,27 +210,6 @@ summaries.
 
 ---
 
-## Limitations
-
-Stated plainly, because they shape how far the results can be trusted:
-
-- **Synthetic data.** Records are generated from seeded distributions, and the
-  risk label is derived from a rule over those same features. High accuracy
-  partly reflects the model recovering a known rule, not discovering structure
-  in real behaviour. Performance on real student data would be lower.
-- **Recall on the minority class is the weak point.** At 0.76, roughly a quarter
-  of at-risk students are missed. For an early-warning tool, recall matters more
-  than precision — a class-weighted model or a lowered decision threshold would
-  trade some false positives for better coverage.
-- **No temporal dimension.** Each student is a single snapshot, so the model
-  cannot detect a decline in progress over a term, which is what an intervention
-  system would actually want.
-- **No fairness evaluation.** Features such as `internet_access` and
-  `device_access` are proxies for household income. A deployed version would
-  need per-group error analysis before being used for anything consequential.
-
----
-
 ## Deployment environment
 
 The prototype ran on **Ubuntu Server 24.04 inside Oracle VirtualBox**, which gave it
@@ -248,16 +226,6 @@ The HDFS transfers were performed through the Hadoop CLI rather than from the
 Python scripts, so they are not reproduced in this repository. SQLite is the
 relational layer the application actually queries; HDFS held the file-level
 artefacts.
-
----
-
-## Team
-
-Group 8 — Bachelor of Science in Computer Engineering, Batangas State University,
-Alangilan Campus. Course adviser: Engr. Kurt Cydrick Atienza.
-
-Crisenciano Altamirano Jr. · **Mheco De Guzman** · Akisha Gweneth Eleazar ·
-Erlynne Evangelista · Romavele Anne Jolo · Cedrick Madlangbayan
 
 ---
 
