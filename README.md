@@ -147,34 +147,6 @@ See [`docs/analysis.png`](docs/analysis.png) and
 
 ---
 
-## Dataset
-
-1,200 records across 7 schools and grades 7–12.
-
-| Column | Type | Description |
-|---|---|---|
-| `student_id` | str | Synthetic identifier |
-| `school_name` | cat | One of 7 Batangas City schools |
-| `grade_level` | int | 7 to 12 |
-| `attendance_rate` | float | Percentage, 65–100 |
-| `quiz_average` | float | 50–100 |
-| `exam_average` | float | 45–100 |
-| `assignment_completion` | float | 55–100 |
-| `study_hours_per_week` | float | 1–20 |
-| `behaviour_incidents` | int | 0–7 |
-| `internet_access` | cat | Yes / No |
-| `device_access` | cat | Personal / Shared / None |
-| `risk_level` | cat | Low / Moderate / High — **target** |
-| `final_status` | cat | On Track / At Risk — **target** |
-
-Class balance: 863 On Track, 337 At Risk.
-
-`data/queries.sql` holds the SQL analytics queries used against the SQLite
-database — average score by school, at-risk counts by grade, attendance
-summaries.
-
----
-
 ## Project structure
 
 ```
@@ -187,7 +159,7 @@ summaries.
 │   ├── process_data.py   ETL into CSV and SQLite
 │   ├── train_model.py    Model training and evaluation
 │   └── run_pipeline.py   Runs all three in order
-├── data/                 Generated datasets, SQLite db, model, SQL queries
+├── data/                 Datasets, SQLite database, trained model, SQL queries
 ├── services/             systemd unit for scheduled pipeline runs
 └── docs/                 Technical paper draft
 ```
