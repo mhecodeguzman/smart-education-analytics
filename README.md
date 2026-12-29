@@ -17,25 +17,7 @@ an interactive dashboard.
 > secondary schools in Batangas City, Philippines. No real student records are
 > used anywhere in this repository.
 
----
-
-## Screenshots
-
-**Dashboard** — filter by school and grade level, with headline metrics across 1,200 students.
-
-![Dashboard](docs/dashboard.png)
-
-**Analysis** — attendance against exam average, coloured by predicted status, above the record table.
-
-![Analysis](docs/analysis.png)
-
-**Single-student prediction** — the trained model scored through the dashboard form.
-
-![Prediction](docs/prediction.png)
-
-**Storage layer** — Hadoop HDFS NameNode holding the raw, clean and model directories.
-
-![HDFS](docs/hdfs.png)
+![Smart Education Analytics dashboard](docs/dashboard.png)
 
 ---
 
@@ -161,6 +143,12 @@ Built with Streamlit and Plotly. Filter by school and grade level, then explore:
 - Attendance against exam average
 - A form that scores a single student through the trained model
 
+![Attendance against exam average, over the record table](docs/analysis.png)
+
+A student scored live through the form, with class probabilities:
+
+![Single student prediction](docs/prediction.png)
+
 ---
 
 ## Dataset
@@ -226,6 +214,8 @@ The HDFS transfers were performed through the Hadoop CLI rather than from the
 Python scripts, so they are not reproduced in this repository. SQLite is the
 relational layer the application actually queries; HDFS held the file-level
 artefacts.
+
+![Hadoop HDFS NameNode](docs/hdfs.png)
 
 ---
 
